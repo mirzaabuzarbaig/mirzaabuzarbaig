@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #060908;
+  --color-obsidian: #0a0f0d;
+  --color-forest: #0e1f18;
+  --color-forest-deep: #10251c;
+  --color-forest-mid: #163327;
+  --color-emerald-core: #238b57;
+  --color-emerald-bright: #3ea873;
+  --color-emerald-mist: #6dc497;
+  --color-parchment: #eae0c8;
+  --color-parchment-warm: #dfd0ae;
+  --color-parchment-deep: #cbb890;
+  --color-gold: #c4a55a;
+  --color-gold-bright: #dfc584;
+  --color-gold-dim: #8b733b;
+  --color-sage: #8d9e92;
+  --color-ink: #1e1912;
+  --color-ink-soft: #3d3426;
+
+  --font-display: "Cinzel", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-void: #060908;
+  --bg-forest: #0e1f18;
+  --emerald: #238b57;
+  --gold: #c4a55a;
+  --parchment: #eae0c8;
+  --sage: #8d9e92;
+}
+
+html {
+  background-color: var(--bg-void);
+  color: var(--parchment);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--bg-void);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Restrained custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #060908;
+}
+::-webkit-scrollbar-thumb {
+  background: #233b30;
+  border-radius: 4px;
+  border: 2px solid #060908;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8b733b;
+}
+
+/* Subtle organic grain overlay for manuscript authenticity */
+.grimoire-grain {
+  background-image: radial-gradient(rgba(196, 165, 90, 0.03) 1px, transparent 0),
+    radial-gradient(rgba(35, 139, 87, 0.025) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Antique parchment surface with delicate edge vignette */
+.parchment-page {
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 250, 235, 0.55), transparent 55%),
+    radial-gradient(circle at 85% 85%, rgba(168, 143, 98, 0.25), transparent 55%),
+    linear-gradient(155deg, #efe6d0 0%, #e4d6b6 52%, #d8c59e 100%);
+  box-shadow:
+    inset 0 0 36px rgba(72, 54, 24, 0.22),
+    inset 0 0 2px rgba(96, 74, 34, 0.45),
+    0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+/* Dark leather folio wrapper */
+.leather-folio {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(35, 139, 87, 0.12), transparent 60%),
+    linear-gradient(160deg, #12241b 0%, #0b1510 55%, #070d0a 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(196, 165, 90, 0.28),
+    inset 0 0 40px rgba(0, 0, 0, 0.45),
+    0 28px 70px rgba(0, 0, 0, 0.65);
+}
+
+/* 3D Perspective utilities for Grimoire intro animation */
+.perspective-1600 {
+  perspective: 1600px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Delicate horizontal gold shimmer on hover */
+.gold-rule {
+  background: linear-gradient(
+    90deg,
+    rgba(196, 165, 90, 0) 0%,
+    rgba(196, 165, 90, 0.72) 50%,
+    rgba(196, 165, 90, 0) 100%
+  );
+}
+
+/* Slow ambient rotation utility */
+@keyframes slow-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-slow-orbit {
+  animation: slow-orbit 60s linear infinite;
+}
+
+@keyframes gentle-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 6.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-slow-orbit,
+  .animate-gentle-float {
+    animation: none !important;
+  }
+}
+
+.reduced-motion-active .animate-slow-orbit,
+.reduced-motion-active .animate-gentle-float {
+  animation: none !important;
+}
