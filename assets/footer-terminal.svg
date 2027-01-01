@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Futuristic terminal footer">
+  <title>Terminal Footer</title>
+  <desc>Thanks for visiting — let&#x27;s build something intelligent.</desc>
+  <defs>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0c0920"/>
+    </linearGradient>
+    <linearGradient id="ftBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.8"/>
+    </linearGradient>
+    <radialGradient id="ftGlow" cx="50%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .cur { animation: blink 1s steps(2, start) infinite; }
+    .beat { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.1; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    @media (prefers-reduced-motion: reduce) {  *, *::before, *::after {    animation: none !important;    transition: none !important;  }  }
+  </style>
+  <rect x="2" y="2" width="1196" height="176" rx="16" fill="url(#ftBg)" stroke="url(#ftBorder)" stroke-width="1.6"/>
+  <rect x="2" y="2" width="1196" height="176" rx="16" fill="url(#ftGlow)"/>
+
+  <!-- Terminal titlebar -->
+  <rect x="2" y="2" width="1196" height="36" rx="16" fill="#0d1528" fill-opacity="0.85"/>
+  <rect x="2" y="22" width="1196" height="16" fill="#0d1528" fill-opacity="0.85"/>
+  <line x1="2" y1="38" x2="1198" y2="38" stroke="#1d2e52" stroke-width="1"/>
+  <circle cx="28" cy="20" r="5" fill="#ec4899"/>
+  <circle cx="46" cy="20" r="5" fill="#3b82f6"/>
+  <circle cx="64" cy="20" r="5" fill="#00ffa3"/>
+  <text x="600" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#7d92b8" letter-spacing="2">SESSION // MIRZAABUZARBAIG/MIRZAABUZARBAIG :: EOF</text>
+
+  <!-- Terminal lines -->
+  <text x="42" y="76" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" fill="#00f0ff" font-weight="700">mirza@cybergrid:~$</text>
+  <text x="217.6" y="76" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" fill="#b6c7e5">echo &quot;Thanks for visiting — let&#x27;s build something intelligent.&quot;</text>
+
+  <text x="42" y="108" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#e6f1ff" font-weight="600">&gt; Thanks for visiting — let&#x27;s build something intelligent.</text>
+  <rect x="604.6" y="93" width="9" height="18" rx="1.5" fill="#00f0ff" class="cur"/>
+
+  <!-- Bottom telemetry bar -->
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#1d2e52" stroke-width="1"/>
+  <circle cx="48" cy="153" r="4" fill="#00ffa3" class="beat"/>
+  <text x="62" y="157" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#00ffa3" letter-spacing="1.4">SYSTEM: ONLINE</text>
+  <text x="250" y="157" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#7d92b8" letter-spacing="1.4">THEME: CYBERPUNK_DARK</text>
+  <text x="500" y="157" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#7d92b8" letter-spacing="1.4">AUTO-SYNC: GITHUB ACTIONS</text>
+  <text x="1158" y="157" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#a855f7" letter-spacing="1.6">NODE: INDIA // @MIRZAABUZARBAIG</text>
+
+  <g fill="none" stroke="#00f0ff" stroke-width="1.6" stroke-linecap="square" opacity="0.7"><path d="M 14 26 L 14 14 L 26 14"/><path d="M 1174 14 L 1186 14 L 1186 26"/><path d="M 14 154 L 14 166 L 26 166"/><path d="M 1174 166 L 1186 166 L 1186 154"/></g>
+</svg>

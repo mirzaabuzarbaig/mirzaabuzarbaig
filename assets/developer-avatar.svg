@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-labelledby="av-title av-desc">
+  <title id="av-title">Mirza Abuzar Baig — Cyberpunk Developer Avatar</title>
+  <desc id="av-desc">Custom vector illustrated cyberpunk developer portrait framed by animated holographic HUD rings.</desc>
+  <defs>
+    <radialGradient id="avBg" cx="50%" cy="45%" r="58%">
+      <stop offset="0%" stop-color="#132247"/>
+      <stop offset="60%" stop-color="#0a1228"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <radialGradient id="avAuraL" cx="22%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="avAuraR" cx="78%" cy="44%" r="46%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="hoodieGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16213e"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1538"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c99374"/>
+      <stop offset="55%" stop-color="#b27a5c"/>
+      <stop offset="100%" stop-color="#8b5a44"/>
+    </linearGradient>
+    <linearGradient id="visorGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.88"/>
+      <stop offset="48%" stop-color="#3b82f6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="avGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="portalClip">
+      <circle cx="210" cy="204" r="144"/>
+    </clipPath>
+    <clipPath id="visorClip">
+      <path d="M 157 180 Q 210 171 263 180 L 259 201 Q 210 212 161 201 Z"/>
+    </clipPath>
+    <pattern id="avGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#00f0ff" stroke-opacity="0.08" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .ring-outer { transform-origin: 210px 204px; animation: spinCW 28s linear infinite; }
+    .ring-inner { transform-origin: 210px 204px; animation: spinCCW 18s linear infinite; }
+    .hover-bob { animation: bob 4.5s ease-in-out infinite; }
+    .led { animation: ledPulse 1.8s ease-in-out infinite; }
+    .sheen { animation: visorSweep 4.2s ease-in-out infinite; }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes ledPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
+    @keyframes visorSweep {
+      0% { transform: translateX(-85px) skewX(-18deg); opacity: 0; }
+      20% { opacity: 0.85; }
+      65% { transform: translateX(120px) skewX(-18deg); opacity: 0; }
+      100% { transform: translateX(120px) skewX(-18deg); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {  *, *::before, *::after {    animation: none !important;    transition: none !important;  }  .sheen { display: none; }}
+  </style>
+
+  <!-- Outer card frame -->
+  <rect x="4" y="4" width="412" height="412" rx="22" fill="#060913" stroke="url(#ringGrad)" stroke-width="1.5" stroke-opacity="0.55"/>
+
+  <!-- Rotating HUD rings -->
+  <g class="ring-outer">
+    <circle cx="210" cy="204" r="176" fill="none" stroke="#00f0ff" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="22 14 4 14"/>
+    <circle cx="210" cy="28" r="4" fill="#00f0ff" filter="url(#avGlow)"/>
+    <circle cx="386" cy="204" r="3.5" fill="#a855f7" filter="url(#avGlow)"/>
+    <circle cx="210" cy="380" r="3.5" fill="#3b82f6"/>
+  </g>
+  <g class="ring-inner">
+    <circle cx="210" cy="204" r="158" fill="none" stroke="#a855f7" stroke-opacity="0.48" stroke-width="1.8" stroke-dasharray="48 22 10 18"/>
+    <circle cx="52" cy="204" r="3.5" fill="#00ffa3" filter="url(#avGlow)"/>
+  </g>
+
+  <!-- Portal portrait -->
+  <circle cx="210" cy="204" r="145" fill="url(#avBg)" stroke="url(#ringGrad)" stroke-width="2.6" filter="url(#avGlow)"/>
+  <g clip-path="url(#portalClip)">
+    <rect x="65" y="60" width="290" height="290" fill="url(#avGrid)"/>
+    <circle cx="210" cy="204" r="145" fill="url(#avAuraL)"/>
+    <circle cx="210" cy="204" r="145" fill="url(#avAuraR)"/>
+
+    <!-- Background hex halo -->
+    <polygon points="210,88 292,135 292,229 210,276 128,229 128,135" fill="none" stroke="#00f0ff" stroke-opacity="0.22" stroke-width="1.2"/>
+
+    <!-- Character Bust -->
+    <g class="hover-bob">
+      <!-- Hoodie shoulders -->
+      <path d="M 96 360 C 102 292 138 256 178 244 L 242 244 C 282 256 318 292 324 360 Z" fill="url(#hoodieGrad)" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1.6"/>
+      <!-- Rim highlights -->
+      <path d="M 102 346 C 110 294 140 260 176 248" fill="none" stroke="#00f0ff" stroke-width="2.6" opacity="0.82"/>
+      <path d="M 318 346 C 310 294 280 260 244 248" fill="none" stroke="#a855f7" stroke-width="2.6" opacity="0.82"/>
+      <!-- Glowing hoodie seam & collar -->
+      <path d="M 164 252 Q 210 292 256 252" fill="none" stroke="#00f0ff" stroke-width="2.2" filter="url(#avGlow)"/>
+      <line x1="188" y1="274" x2="184" y2="338" stroke="#00f0ff" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+      <line x1="232" y1="274" x2="236" y2="338" stroke="#a855f7" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+      <circle cx="184" cy="340" r="3.2" fill="#00f0ff"/>
+      <circle cx="236" cy="340" r="3.2" fill="#a855f7"/>
+
+      <!-- Neck -->
+      <path d="M 188 228 L 188 260 Q 210 272 232 260 L 232 228 Z" fill="#98654b"/>
+      <path d="M 188 232 Q 210 248 232 232 L 232 244 Q 210 260 188 244 Z" fill="#6b4231" opacity="0.48"/>
+
+      <!-- Ears -->
+      <ellipse cx="151" cy="196" rx="10" ry="16" fill="#9f6c52"/>
+      <ellipse cx="269" cy="196" rx="10" ry="16" fill="#8b5a44"/>
+
+      <!-- Headphones Band & Cups -->
+      <path d="M 140 190 C 138 118 282 118 280 190" fill="none" stroke="#1e293b" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 140 188 C 142 126 278 126 280 188" fill="none" stroke="#00f0ff" stroke-width="1.8" stroke-opacity="0.7"/>
+      <!-- Left ear cup -->
+      <rect x="131" y="170" width="22" height="50" rx="10" fill="#0f172a" stroke="#00f0ff" stroke-width="2"/>
+      <rect x="136" y="182" width="4" height="26" rx="2" fill="#00f0ff" class="led" filter="url(#avGlow)"/>
+      <!-- Right ear cup -->
+      <rect x="267" y="170" width="22" height="50" rx="10" fill="#0f172a" stroke="#a855f7" stroke-width="2"/>
+      <rect x="280" y="182" width="4" height="26" rx="2" fill="#00ffa3" class="led" filter="url(#avGlow)"/>
+      <!-- Mic boom -->
+      <path d="M 144 212 Q 160 236 188 232" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="190" cy="232" r="3" fill="#00ffa3" class="led"/>
+
+      <!-- Head -->
+      <path d="M 155 168 C 155 128 265 128 265 168 L 263 200 C 261 232 238 250 210 250 C 182 250 159 232 157 200 Z" fill="url(#skinGrad)"/>
+      <!-- Left/Right face rim light -->
+      <path d="M 157 170 L 158 202 C 160 225 174 240 190 246" fill="none" stroke="#00f0ff" stroke-width="2.2" opacity="0.65"/>
+      <path d="M 263 170 L 262 202 C 260 225 246 240 230 246" fill="none" stroke="#a855f7" stroke-width="2.2" opacity="0.65"/>
+
+      <!-- Hair silhouette -->
+      <path d="M 151 174 C 148 134 176 112 212 114 C 248 116 271 134 269 174 L 262 162 C 248 148 228 146 208 152 C 188 158 170 154 158 166 Z" fill="#0d1323"/>
+      <path d="M 164 138 Q 204 120 244 134" fill="none" stroke="#3b82f6" stroke-width="1.6" stroke-opacity="0.55"/>
+
+      <!-- Subtle beard shadow / confident smile -->
+      <path d="M 196 226 Q 210 235 224 226" fill="none" stroke="#5b3426" stroke-width="2.6" stroke-linecap="round"/>
+
+      <!-- Cyber Visor Glasses -->
+      <path d="M 157 180 Q 210 171 263 180 L 259 201 Q 210 212 161 201 Z" fill="#091326" stroke="url(#ringGrad)" stroke-width="2.4" filter="url(#avGlow)"/>
+      <g clip-path="url(#visorClip)">
+        <path d="M 157 180 Q 210 171 263 180 L 259 201 Q 210 212 161 201 Z" fill="url(#visorGrad)" opacity="0.45"/>
+        <!-- Visor HUD waveform / code ticks -->
+        <line x1="168" y1="189" x2="196" y2="189" stroke="#00f0ff" stroke-width="2" opacity="0.9"/>
+        <line x1="172" y1="195" x2="188" y2="195" stroke="#ffffff" stroke-width="1.4" opacity="0.7"/>
+        <polyline points="218,194 224,194 228,184 233,198 238,188 243,193 254,193" fill="none" stroke="#00ffa3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Animated glint sweep -->
+        <rect x="175" y="168" width="28" height="48" fill="url(#sheenGrad)" class="sheen"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Corner telemetry ticks & bottom pill badge -->
+  <g fill="none" stroke="#00f0ff" stroke-width="1.8" stroke-linecap="square" opacity="0.75"><path d="M 18 32 L 18 18 L 32 18"/><path d="M 388 18 L 402 18 L 402 32"/><path d="M 18 388 L 18 402 L 32 402"/><path d="M 388 402 L 402 402 L 402 388"/></g>
+  <g transform="translate(104, 362)">
+    <rect x="0" y="0" width="212" height="32" rx="16" fill="#0d1528" stroke="url(#ringGrad)" stroke-width="1.5"/>
+    <circle cx="20" cy="16" r="4" fill="#00ffa3" class="led" filter="url(#avGlow)"/>
+    <text x="114" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#e6f1ff" letter-spacing="1.6">@MIRZAABUZARBAIG</text>
+  </g>
+</svg>

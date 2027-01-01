@@ -1,0 +1,95 @@
+{
+  "featured": [
+    {
+      "id": "voya-ai",
+      "title": "VOYA AI",
+      "code": "SYS // 01",
+      "subtitle": "AI-Powered Travel Planning & Cost Optimization Platform",
+      "description": "Full-stack travel planning platform pairing a React + Vite frontend with a Spring Boot (Java 21) REST API, JWT & BCrypt authentication, PostgreSQL persistence, and a Python ML service.",
+      "repo_url": "https://github.com/mirzaabuzarbaig/VOYA-AI",
+      "live_url": "https://voya-ai-black.vercel.app",
+      "asset": "assets/project-voya-ai.svg",
+      "accent": "cyan",
+      "secondary_accent": "blue",
+      "layout": "wide",
+      "visual": "route",
+      "tech": [
+        "Java 21",
+        "Spring Boot",
+        "React",
+        "Vite",
+        "PostgreSQL",
+        "Python",
+        "JWT / BCrypt",
+        "Docker",
+        "Vercel"
+      ]
+    },
+    {
+      "id": "agentic-rag",
+      "title": "Agentic RAG Schedule Assistant",
+      "code": "SYS // 02",
+      "subtitle": "Natural-Language Schedule Manager with LangGraph & ChromaDB",
+      "description": "Multi-step agentic assistant that retrieves, creates, moves, and conflict-checks events using Gemini embeddings, ChromaDB search, and LangGraph memory.",
+      "repo_url": "https://github.com/mirzaabuzarbaig/agentic-rag-schedule-assistant",
+      "live_url": "",
+      "asset": "assets/project-agentic-rag.svg",
+      "accent": "violet",
+      "secondary_accent": "cyan",
+      "layout": "half",
+      "visual": "graph",
+      "tech": [
+        "Python",
+        "LangGraph",
+        "LangChain",
+        "Gemini API",
+        "ChromaDB",
+        "Streamlit",
+        "Pydantic"
+      ]
+    },
+    {
+      "id": "foodforall",
+      "title": "FoodForAll",
+      "code": "SYS // 03",
+      "subtitle": "Smart Ration Shop Distribution & ML Management System",
+      "description": "Digital ration shop platform streamlining beneficiary records, ration issuance tracking, role-based admin dashboards, and Flask ML prediction services on MySQL.",
+      "repo_url": "https://github.com/mirzaabuzarbaig/FoodForAll",
+      "live_url": "https://food-for-all-two.vercel.app",
+      "asset": "assets/project-foodforall.svg",
+      "accent": "blue",
+      "secondary_accent": "mint",
+      "layout": "half",
+      "visual": "network",
+      "tech": [
+        "Node.js",
+        "Express",
+        "Python Flask",
+        "MySQL",
+        "HTML / CSS",
+        "JavaScript",
+        "Vercel"
+      ]
+    }
+  ],
+  "other_repos": [
+    {
+      "name": "KindHarvest",
+      "url": "https://github.com/mirzaabuzarbaig/KindHarvest",
+      "live_url": "https://kindharvest.netlify.app/",
+      "note": "AI-powered food donation platform (React, TypeScript, Tailwind CSS, shadcn/ui, Supabase)"
+    },
+    {
+      "name": "langchain",
+      "url": "https://github.com/mirzaabuzarbaig/langchain",
+      "live_url": "",
+      "note": "Python experiments with LangChain workflows"
+    },
+    {
+      "name": "rag",
+      "url": "https://github.com/mirzaabuzarbaig/rag",
+      "live_url": "",
+      "note": "Python Retrieval-Augmented Generation explorations"
+    }
+  ]
+}

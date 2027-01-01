@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "id": "languages",
+      "title": "LANGUAGES",
+      "code": "01",
+      "accent": "cyan",
+      "items": ["Python", "Java", "JavaScript", "TypeScript", "HTML5", "CSS3", "SQL"]
+    },
+    {
+      "id": "ai",
+      "title": "AI & AGENTIC SYSTEMS",
+      "code": "02",
+      "accent": "violet",
+      "items": ["LangChain", "LangGraph", "Gemini API", "ChromaDB", "RAG", "Pydantic"]
+    },
+    {
+      "id": "frontend",
+      "title": "FRONTEND",
+      "code": "03",
+      "accent": "blue",
+      "items": ["React", "Vite", "Tailwind CSS", "shadcn/ui", "Streamlit"]
+    },
+    {
+      "id": "backend",
+      "title": "BACKEND & DATA",
+      "code": "04",
+      "accent": "mint",
+      "items": ["Spring Boot", "Node.js", "Express", "Flask", "PostgreSQL", "MySQL", "Supabase"]
+    },
+    {
+      "id": "devops",
+      "title": "DEPLOY & TOOLING",
+      "code": "05",
+      "accent": "magenta",
+      "items": ["Docker", "Git", "GitHub Actions", "Vercel", "Netlify"]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 248" width="1100" height="248" role="img" aria-label="VOYA AI project card">
+  <title>VOYA AI — AI-Powered Travel Planning &amp; Cost Optimization Platform</title>
+  <desc>Full-stack travel planning platform pairing a React + Vite frontend with a Spring Boot (Java 21) REST API, JWT &amp; BCrypt authentication, PostgreSQL persistence, and a Python ML service.</desc>
+  <defs>
+    <linearGradient id="pg-voya-ai" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1528"/>
+      <stop offset="100%" stop-color="#090d20"/>
+    </linearGradient>
+    <linearGradient id="pb-voya-ai" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#2a4375" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="glow-voya-ai" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .route-pulse { stroke-dasharray: 42 220; stroke-dashoffset: 262; animation: dashMove 3.8s linear infinite; }
+    .flow-dash { stroke-dashoffset: 28; animation: dashFlow 2.2s linear infinite; }
+    .step-dot { animation: dotBlink 2.8s ease-in-out infinite; }
+    .ring-ping { animation: ping 2.4s ease-out infinite; transform-origin: 36px 120px; }
+    @keyframes dashMove { to { stroke-dashoffset: 0; } }
+    @keyframes dashFlow { to { stroke-dashoffset: 0; } }
+    @keyframes dotBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes ping { 0% { opacity: 0.85; r: 6; } 100% { opacity: 0; r: 17; } }
+    @media (prefers-reduced-motion: reduce) {  *, *::before, *::after {    animation: none !important;    transition: none !important;  }  .route-pulse, .mover, .ring-ping { display: none; }}
+  </style>
+
+  <rect x="2" y="2" width="1096" height="244" rx="16" fill="url(#pg-voya-ai)" stroke="url(#pb-voya-ai)" stroke-width="1.6"/>
+  <rect x="2" y="2" width="1096" height="244" rx="16" fill="url(#glow-voya-ai)"/>
+  <rect x="2" y="2" width="6" height="244" rx="3" fill="#00f0ff"/>
+
+  <!-- Top system bar -->
+  <text x="32" y="34" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#00f0ff" letter-spacing="1.8">SYS // 01</text>
+  <g transform="translate(958, 16)">
+    <rect width="114" height="24" rx="12" fill="#071324" stroke="#00ffa3" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="13" cy="12" r="3" fill="#00ffa3" class="step-dot"/>
+    <text x="64" y="16" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#00ffa3" letter-spacing="1">LIVE + REPO</text>
+  </g>
+
+  <!-- Title & subtitle -->
+  <text x="32" y="70" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="27" font-weight="800" fill="#e6f1ff" letter-spacing="0.4">VOYA AI</text>
+  <text x="32" y="94" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" fill="#3b82f6" font-weight="600">AI-Powered Travel Planning &amp; Cost Optimization Platform</text>
+
+  <!-- Description -->
+  <text x="32" y="118" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" fill="#b6c7e5">Full-stack travel planning platform pairing a React + Vite frontend with a Spring</text><text x="32" y="138" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" fill="#b6c7e5">Boot (Java 21) REST API, JWT &amp; BCrypt authentication, PostgreSQL persistence, and</text><text x="32" y="158" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" fill="#b6c7e5">a Python ML service.</text>
+
+  <!-- Tech pills -->
+  <g transform="translate(32, 186)"><rect width="60" height="23" rx="5" fill="#081022" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1"/><text x="30.0" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e6f1ff">Java 21</text></g><g transform="translate(99, 186)"><rect width="85" height="23" rx="5" fill="#081022" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1"/><text x="42.5" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e6f1ff">Spring Boot</text></g><g transform="translate(191, 186)"><rect width="50" height="23" rx="5" fill="#081022" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1"/><text x="25.0" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e6f1ff">React</text></g><g transform="translate(248, 186)"><rect width="50" height="23" rx="5" fill="#081022" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1"/><text x="25.0" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e6f1ff">Vite</text></g><g transform="translate(305, 186)"><rect width="79" height="23" rx="5" fill="#081022" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1"/><text x="39.5" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e6f1ff">PostgreSQL</text></g><g transform="translate(391, 186)"><rect width="53" height="23" rx="5" fill="#081022" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1"/><text x="26.5" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e6f1ff">Python</text></g><g transform="translate(451, 186)"><rect width="91" height="23" rx="5" fill="#081022" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1"/><text x="45.5" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e6f1ff">JWT / BCrypt</text></g><g transform="translate(549, 186)"><rect width="53" height="23" rx="5" fill="#081022" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1"/><text x="26.5" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e6f1ff">Docker</text></g><g transform="translate(609, 186)"><rect width="53" height="23" rx="5" fill="#081022" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1"/><text x="26.5" y="15.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#e6f1ff">Vercel</text></g>
+
+  <!-- Mini animated architecture visual -->
+  
+    <g transform="translate(716, 46)">
+      <rect width="352" height="166" rx="12" fill="#070d1f" stroke="#00f0ff" stroke-opacity="0.32" stroke-width="1"/>
+      <line x1="20" y1="91" x2="332" y2="91" stroke="#13213d" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="176" y1="18" x2="176" y2="148" stroke="#13213d" stroke-width="1" stroke-dasharray="4 6"/>
+      <!-- Curved flight routes -->
+      <path id="routePathA" d="M 36 120 Q 148 18 312 54" fill="none" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="5 5"/>
+      <path d="M 36 120 Q 148 18 312 54" fill="none" stroke="#00f0ff" stroke-width="2.2" class="route-pulse"/>
+      <path d="M 36 120 Q 194 152 312 54" fill="none" stroke="#3b82f6" stroke-opacity="0.4" stroke-width="1.6"/>
+      <!-- Waypoint nodes -->
+      <circle cx="36" cy="120" r="6" fill="#00f0ff"/>
+      <circle cx="36" cy="120" r="11" fill="none" stroke="#00f0ff" stroke-opacity="0.5" class="ring-ping"/>
+      <circle cx="162" cy="58" r="5" fill="#00ffa3"/>
+      <circle cx="312" cy="54" r="6" fill="#a855f7"/>
+      <!-- Moving traveler pulse -->
+      <circle r="4.5" fill="#ffffff" class="mover">
+        <animateMotion dur="4.2s" repeatCount="indefinite" path="M 36 120 Q 148 18 312 54"/>
+      </circle>
+      <text x="16" y="24" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#00f0ff" letter-spacing="1.4">ROUTE_OPT :: ACTIVE</text>
+      <text x="16" y="152" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#7d92b8">ORIGIN</text>
+      <text x="336" y="152" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#7d92b8">DEST // OPTIMAL</text>
+    </g>
+
+  <!-- Bottom CTA hint -->
+  <text x="1072" y="234" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7d92b8" letter-spacing="1.2">CLICK TO EXPLORE REPO -&gt;</text>
+
+  <g fill="none" stroke="#00f0ff" stroke-width="1.3" stroke-linecap="square" opacity="0.5"><path d="M 14 24 L 14 14 L 24 14"/><path d="M 1076 14 L 1086 14 L 1086 24"/><path d="M 14 224 L 14 234 L 24 234"/><path d="M 1076 234 L 1086 234 L 1086 224"/></g>
+</svg>

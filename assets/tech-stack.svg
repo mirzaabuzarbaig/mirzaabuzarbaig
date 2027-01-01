@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 462" width="1100" height="462" role="img" aria-label="Animated technology stack matrix">
+  <title>Technology Stack Matrix</title>
+  <desc>Verified languages, AI frameworks, frontend, backend, data, and deployment tools used across public repositories.</desc>
+  <defs>
+    <linearGradient id="tsBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0b0920"/>
+    </linearGradient>
+    <linearGradient id="tsBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.8"/>
+    </linearGradient>
+    <pattern id="tsGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#13213d" stroke-width="0.6" opacity="0.6"/>
+    </pattern>
+  </defs>
+  <style>
+    .node-pulse {
+      animation: nodeGlow 2.4s ease-in-out infinite;
+    }
+    .scan-line {
+      stroke-dasharray: 90 500;
+      stroke-dashoffset: 590;
+      animation: lineFlow 4.5s linear infinite;
+    }
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes lineFlow {
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {  *, *::before, *::after {    animation: none !important;    transition: none !important;  }  .scan-line { display: none; }}
+  </style>
+
+  <rect x="2" y="2" width="1096" height="458" rx="18" fill="url(#tsBg)" stroke="url(#tsBorder)" stroke-width="1.6"/>
+  <rect x="2" y="2" width="1096" height="458" rx="18" fill="url(#tsGrid)"/>
+
+  <!-- Header -->
+  <text x="28" y="39" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" fill="#00f0ff" letter-spacing="2.2">TECH_STACK // VERIFIED ARSENAL</text>
+  <text x="1072" y="39" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#7d92b8" letter-spacing="1.6">SOURCED FROM PUBLIC REPOS</text>
+  <line x1="28" y1="52" x2="1072" y2="52" stroke="#1d2e52" stroke-width="1"/>
+
+  
+  <g transform="translate(26, 66)">
+    <rect width="512" height="122" rx="12" fill="#0d1528" fill-opacity="0.92" stroke="#2a4375" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="122" rx="2" fill="#00f0ff"/>
+    <rect x="0" y="0" width="512" height="34" rx="12" fill="#00f0ff" fill-opacity="0.06"/>
+    <circle cx="24" cy="24" r="4" fill="#00f0ff" class="node-pulse" style="animation-delay: 0.0s;"/>
+    <text x="36" y="28" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#00f0ff" letter-spacing="1.8">01 // LANGUAGES</text>
+    <line x1="20" y1="38" x2="492" y2="38" stroke="#1d2e52" stroke-width="1"/>
+    <line x1="20" y1="38" x2="492" y2="38" stroke="#00f0ff" stroke-width="1.4" class="scan-line" style="animation-delay: 0.0s;"/>
+    <g transform="translate(20, 50)"><rect width="65" height="28" rx="6" fill="#081022" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00f0ff"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Python</text></g><g transform="translate(95, 50)"><rect width="60" height="28" rx="6" fill="#081022" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00f0ff"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Java</text></g><g transform="translate(165, 50)"><rect width="93" height="28" rx="6" fill="#081022" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00f0ff"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">JavaScript</text></g><g transform="translate(268, 50)"><rect width="93" height="28" rx="6" fill="#081022" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00f0ff"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">TypeScript</text></g><g transform="translate(371, 50)"><rect width="60" height="28" rx="6" fill="#081022" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00f0ff"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">HTML5</text></g><g transform="translate(20, 84)"><rect width="60" height="28" rx="6" fill="#081022" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00f0ff"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">CSS3</text></g><g transform="translate(90, 84)"><rect width="60" height="28" rx="6" fill="#081022" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00f0ff"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">SQL</text></g>
+  </g>
+  <g transform="translate(562, 66)">
+    <rect width="512" height="122" rx="12" fill="#0d1528" fill-opacity="0.92" stroke="#2a4375" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="122" rx="2" fill="#a855f7"/>
+    <rect x="0" y="0" width="512" height="34" rx="12" fill="#a855f7" fill-opacity="0.06"/>
+    <circle cx="24" cy="24" r="4" fill="#a855f7" class="node-pulse" style="animation-delay: 0.6s;"/>
+    <text x="36" y="28" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#a855f7" letter-spacing="1.8">02 // AI &amp; AGENTIC SYSTEMS</text>
+    <line x1="20" y1="38" x2="492" y2="38" stroke="#1d2e52" stroke-width="1"/>
+    <line x1="20" y1="38" x2="492" y2="38" stroke="#a855f7" stroke-width="1.4" class="scan-line" style="animation-delay: 0.6s;"/>
+    <g transform="translate(20, 50)"><rect width="86" height="28" rx="6" fill="#081022" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#a855f7"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">LangChain</text></g><g transform="translate(116, 50)"><rect width="86" height="28" rx="6" fill="#081022" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#a855f7"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">LangGraph</text></g><g transform="translate(212, 50)"><rect width="93" height="28" rx="6" fill="#081022" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#a855f7"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Gemini API</text></g><g transform="translate(315, 50)"><rect width="79" height="28" rx="6" fill="#081022" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#a855f7"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">ChromaDB</text></g><g transform="translate(404, 50)"><rect width="60" height="28" rx="6" fill="#081022" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#a855f7"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">RAG</text></g><g transform="translate(20, 84)"><rect width="79" height="28" rx="6" fill="#081022" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#a855f7"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Pydantic</text></g>
+  </g>
+  <g transform="translate(26, 204)">
+    <rect width="512" height="122" rx="12" fill="#0d1528" fill-opacity="0.92" stroke="#2a4375" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="122" rx="2" fill="#3b82f6"/>
+    <rect x="0" y="0" width="512" height="34" rx="12" fill="#3b82f6" fill-opacity="0.06"/>
+    <circle cx="24" cy="24" r="4" fill="#3b82f6" class="node-pulse" style="animation-delay: 1.2s;"/>
+    <text x="36" y="28" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#3b82f6" letter-spacing="1.8">03 // FRONTEND</text>
+    <line x1="20" y1="38" x2="492" y2="38" stroke="#1d2e52" stroke-width="1"/>
+    <line x1="20" y1="38" x2="492" y2="38" stroke="#3b82f6" stroke-width="1.4" class="scan-line" style="animation-delay: 1.2s;"/>
+    <g transform="translate(20, 50)"><rect width="60" height="28" rx="6" fill="#081022" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#3b82f6"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">React</text></g><g transform="translate(90, 50)"><rect width="60" height="28" rx="6" fill="#081022" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#3b82f6"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Vite</text></g><g transform="translate(160, 50)"><rect width="107" height="28" rx="6" fill="#081022" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#3b82f6"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Tailwind CSS</text></g><g transform="translate(277, 50)"><rect width="86" height="28" rx="6" fill="#081022" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#3b82f6"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">shadcn/ui</text></g><g transform="translate(373, 50)"><rect width="86" height="28" rx="6" fill="#081022" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#3b82f6"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Streamlit</text></g>
+  </g>
+  <g transform="translate(562, 204)">
+    <rect width="512" height="122" rx="12" fill="#0d1528" fill-opacity="0.92" stroke="#2a4375" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="122" rx="2" fill="#00ffa3"/>
+    <rect x="0" y="0" width="512" height="34" rx="12" fill="#00ffa3" fill-opacity="0.06"/>
+    <circle cx="24" cy="24" r="4" fill="#00ffa3" class="node-pulse" style="animation-delay: 1.8s;"/>
+    <text x="36" y="28" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#00ffa3" letter-spacing="1.8">04 // BACKEND &amp; DATA</text>
+    <line x1="20" y1="38" x2="492" y2="38" stroke="#1d2e52" stroke-width="1"/>
+    <line x1="20" y1="38" x2="492" y2="38" stroke="#00ffa3" stroke-width="1.4" class="scan-line" style="animation-delay: 1.8s;"/>
+    <g transform="translate(20, 50)"><rect width="100" height="28" rx="6" fill="#081022" stroke="#00ffa3" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00ffa3"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Spring Boot</text></g><g transform="translate(130, 50)"><rect width="72" height="28" rx="6" fill="#081022" stroke="#00ffa3" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00ffa3"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Node.js</text></g><g transform="translate(212, 50)"><rect width="72" height="28" rx="6" fill="#081022" stroke="#00ffa3" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00ffa3"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Express</text></g><g transform="translate(294, 50)"><rect width="60" height="28" rx="6" fill="#081022" stroke="#00ffa3" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00ffa3"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Flask</text></g><g transform="translate(364, 50)"><rect width="93" height="28" rx="6" fill="#081022" stroke="#00ffa3" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00ffa3"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">PostgreSQL</text></g><g transform="translate(20, 84)"><rect width="60" height="28" rx="6" fill="#081022" stroke="#00ffa3" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00ffa3"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">MySQL</text></g><g transform="translate(90, 84)"><rect width="79" height="28" rx="6" fill="#081022" stroke="#00ffa3" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#00ffa3"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Supabase</text></g>
+  </g>
+  <g transform="translate(26, 342)">
+    <rect width="1048" height="92" rx="12" fill="#0d1528" fill-opacity="0.92" stroke="#2a4375" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="92" rx="2" fill="#ec4899"/>
+    <rect x="0" y="0" width="1048" height="34" rx="12" fill="#ec4899" fill-opacity="0.06"/>
+    <circle cx="24" cy="24" r="4" fill="#ec4899" class="node-pulse" style="animation-delay: 2.4s;"/>
+    <text x="36" y="28" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#ec4899" letter-spacing="1.8">05 // DEPLOY &amp; TOOLING</text>
+    <line x1="20" y1="38" x2="1028" y2="38" stroke="#1d2e52" stroke-width="1"/>
+    <line x1="20" y1="38" x2="1028" y2="38" stroke="#ec4899" stroke-width="1.4" class="scan-line" style="animation-delay: 2.4s;"/>
+    <g transform="translate(20, 50)"><rect width="65" height="28" rx="6" fill="#081022" stroke="#ec4899" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#ec4899"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Docker</text></g><g transform="translate(95, 50)"><rect width="60" height="28" rx="6" fill="#081022" stroke="#ec4899" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#ec4899"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Git</text></g><g transform="translate(165, 50)"><rect width="121" height="28" rx="6" fill="#081022" stroke="#ec4899" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#ec4899"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">GitHub Actions</text></g><g transform="translate(296, 50)"><rect width="65" height="28" rx="6" fill="#081022" stroke="#ec4899" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#ec4899"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Vercel</text></g><g transform="translate(371, 50)"><rect width="72" height="28" rx="6" fill="#081022" stroke="#ec4899" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="11" cy="14" r="2.6" fill="#ec4899"/><text x="20" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#e6f1ff">Netlify</text></g>
+  </g>
+
+  <g fill="none" stroke="#00f0ff" stroke-width="1.6" stroke-linecap="square" opacity="0.65"><path d="M 14 28 L 14 14 L 28 14"/><path d="M 1072 14 L 1086 14 L 1086 28"/><path d="M 14 434 L 14 448 L 28 448"/><path d="M 1072 448 L 1086 448 L 1086 434"/></g>
+</svg>

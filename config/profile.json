@@ -1,0 +1,69 @@
+{
+  "username": "mirzaabuzarbaig",
+  "repository": "mirzaabuzarbaig/mirzaabuzarbaig",
+  "display_name": "Mirza Abuzar Baig",
+  "handle": "@mirzaabuzarbaig",
+  "role": "Full-Stack & AI Systems Developer",
+  "location": "India",
+  "status": "ONLINE // BUILDING",
+  "tagline": "AI SYSTEMS • FULL-STACK ENGINEERING • AGENTIC WORKFLOWS",
+  "github_url": "https://github.com/mirzaabuzarbaig",
+  "member_since": "2025-10-13",
+  "typing_lines": [
+    "Building AI-powered full-stack platforms",
+    "Designing Agentic RAG & LangGraph workflows",
+    "Shipping React, Spring Boot & Python ML systems",
+    "Engineering real-world apps from India to the cloud"
+  ],
+  "about_summary": [
+    "Focused on practical AI systems, agentic workflows, and full-stack web engineering.",
+    "Connecting LLM reasoning (LangChain, LangGraph, Gemini, ChromaDB) with reliable backends.",
+    "Shipping end-to-end applications across travel planning, smart scheduling, and food systems."
+  ],
+  "focus_areas": [
+    "Agentic RAG",
+    "Full-Stack Web",
+    "ML Services",
+    "API Engineering"
+  ],
+  "terminal_prompt": "mirza@cybergrid:~$",
+  "footer_message": "Thanks for visiting — let's build something intelligent.",
+  "socials": {
+    "github": {
+      "label": "GITHUB",
+      "sublabel": "@mirzaabuzarbaig",
+      "url": "https://github.com/mirzaabuzarbaig",
+      "accent": "cyan"
+    },
+    "voya": {
+      "label": "VOYA AI",
+      "sublabel": "Live Demo",
+      "url": "https://voya-ai-black.vercel.app",
+      "accent": "blue"
+    },
+    "foodforall": {
+      "label": "FOODFORALL",
+      "sublabel": "Live Demo",
+      "url": "https://food-for-all-two.vercel.app",
+      "accent": "violet"
+    },
+    "kindharvest": {
+      "label": "KINDHARVEST",
+      "sublabel": "Live Demo",
+      "url": "https://kindharvest.netlify.app/",
+      "accent": "mint"
+    },
+    "connect": {
+      "label": "SAY HI",
+      "sublabel": "Open Issue",
+      "url": "https://github.com/mirzaabuzarbaig/mirzaabuzarbaig/issues/new",
+      "accent": "magenta"
+    }
+  },
+  "optional_socials": {
+    "linkedin": "",
+    "email": "",
+    "twitter": "",
+    "portfolio": ""
+  }
+}

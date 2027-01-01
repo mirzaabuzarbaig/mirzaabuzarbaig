@@ -1,0 +1,42 @@
+{
+  "colors": {
+    "bg_void": "#060913",
+    "bg_deep": "#0a0f1e",
+    "surface": "#0d1528",
+    "surface_alt": "#111c34",
+    "border": "#1d2e52",
+    "border_bright": "#2a4375",
+    "cyan": "#00f0ff",
+    "blue": "#3b82f6",
+    "sky": "#00a8ff",
+    "violet": "#a855f7",
+    "indigo": "#6366f1",
+    "magenta": "#ec4899",
+    "mint": "#00ffa3",
+    "text": "#e6f1ff",
+    "text_soft": "#b6c7e5",
+    "muted": "#7d92b8",
+    "grid_line": "#13213d",
+    "cell_0": "#0f172a",
+    "cell_1": "#0c3559",
+    "cell_2": "#0e6aa8",
+    "cell_3": "#00b8e6",
+    "cell_4": "#00f0ff"
+  },
+  "fonts": {
+    "mono": "'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace",
+    "sans": "'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif"
+  },
+  "language_colors": {
+    "Java": "#3b82f6",
+    "JavaScript": "#00f0ff",
+    "TypeScript": "#a855f7",
+    "Python": "#00ffa3",
+    "HTML": "#ec4899",
+    "CSS": "#6366f1",
+    "PLpgSQL": "#00a8ff",
+    "Dockerfile": "#38bdf8",
+    "Batchfile": "#94a3b8",
+    "Procfile": "#64748b"
+  }
+}

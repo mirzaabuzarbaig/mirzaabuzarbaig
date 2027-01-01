@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 318" width="680" height="318" role="img" aria-label="Developer identity telemetry card">
+  <title>Developer Identity Card — Mirza Abuzar Baig</title>
+  <desc>Full-Stack &amp; AI Systems Developer based in India</desc>
+  <defs>
+    <linearGradient id="idBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1528"/>
+      <stop offset="100%" stop-color="#0b0f24"/>
+    </linearGradient>
+    <linearGradient id="idBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .wave {
+      stroke-dasharray: 720;
+      stroke-dashoffset: 720;
+      animation: drawWave 4.8s ease-in-out infinite;
+    }
+    .ping {
+      animation: pingRing 2.6s ease-out infinite;
+      transform-origin: 626px 32px;
+    }
+    @keyframes drawWave {
+      0% { stroke-dashoffset: 720; opacity: 0.4; }
+      50% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: -720; opacity: 0.4; }
+    }
+    @keyframes pingRing {
+      0% { transform: scale(0.7); opacity: 0.9; }
+      100% { transform: scale(2.2); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {  *, *::before, *::after {    animation: none !important;    transition: none !important;  }  .wave { stroke-dashoffset: 0 !important; opacity: 0.9 !important; } .ping { display: none; }}
+  </style>
+
+  <rect x="1.5" y="1.5" width="677" height="315" rx="16" fill="url(#idBg)" stroke="url(#idBorder)" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="1.5" y="1.5" width="677" height="52" rx="16" fill="#080e1f"/>
+  <rect x="1.5" y="34" width="677" height="20" fill="#080e1f"/>
+  <line x1="2" y1="54" x2="678" y2="54" stroke="#1d2e52" stroke-width="1"/>
+  <text x="34" y="33" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#00f0ff" letter-spacing="2">DEVELOPER_IDENTITY.SYS</text>
+  <text x="580" y="33" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#00ffa3" letter-spacing="1.6">VERIFIED</text>
+  <circle cx="626" cy="32" r="5" fill="#00ffa3"/>
+  <circle cx="626" cy="32" r="5" fill="none" stroke="#00ffa3" stroke-width="1.5" class="ping"/>
+
+  <!-- Key/value telemetry rows -->
+  <text x="34" y="88" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#00f0ff" letter-spacing="1.4">IDENTITY</text><text x="148" y="88" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#b6c7e5">::</text><text x="172" y="88" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#e6f1ff">Mirza Abuzar Baig</text><text x="34" y="114" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#3b82f6" letter-spacing="1.4">HANDLE</text><text x="148" y="114" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#b6c7e5">::</text><text x="172" y="114" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#e6f1ff">@mirzaabuzarbaig</text><text x="34" y="140" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#a855f7" letter-spacing="1.4">ROLE</text><text x="148" y="140" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#b6c7e5">::</text><text x="172" y="140" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#e6f1ff">Full-Stack &amp; AI Systems Developer</text><text x="34" y="166" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#00ffa3" letter-spacing="1.4">LOCATION</text><text x="148" y="166" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#b6c7e5">::</text><text x="172" y="166" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#e6f1ff">India  •  Active since Oct 2025</text><text x="34" y="192" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#b6c7e5" letter-spacing="1.4">MISSION</text><text x="148" y="192" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#b6c7e5">::</text><text x="172" y="192" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#e6f1ff">Turning ideas into AI-enabled, shippable web systems</text>
+
+  <!-- Focus pills -->
+  <text x="34" y="210" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7d92b8" letter-spacing="1.8">PRIMARY FOCUS MODULES</text>
+  <g transform="translate(34, 220)"><rect width="120" height="28" rx="6" fill="#111c34" stroke="#00f0ff" stroke-opacity="0.65" stroke-width="1.2"/><circle cx="13" cy="14" r="3" fill="#00f0ff"/><text x="24" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#e6f1ff">Agentic RAG</text></g><g transform="translate(166.4, 220)"><rect width="146" height="28" rx="6" fill="#111c34" stroke="#a855f7" stroke-opacity="0.65" stroke-width="1.2"/><circle cx="13" cy="14" r="3" fill="#a855f7"/><text x="24" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#e6f1ff">Full-Stack Web</text></g><g transform="translate(324.0, 220)"><rect width="120" height="28" rx="6" fill="#111c34" stroke="#3b82f6" stroke-opacity="0.65" stroke-width="1.2"/><circle cx="13" cy="14" r="3" fill="#3b82f6"/><text x="24" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#e6f1ff">ML Services</text></g><g transform="translate(456.4, 220)"><rect width="154" height="28" rx="6" fill="#111c34" stroke="#00ffa3" stroke-opacity="0.65" stroke-width="1.2"/><circle cx="13" cy="14" r="3" fill="#00ffa3"/><text x="24" y="18" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#e6f1ff">API Engineering</text></g>
+
+  <!-- Bottom oscilloscope waveform -->
+  <line x1="34" y1="268" x2="646" y2="268" stroke="#1d2e52" stroke-width="1" stroke-dasharray="4 6"/>
+  <path d="M 34 286 L 120 286 L 140 272 L 154 298 L 168 276 L 182 286 L 280 286 L 296 270 L 312 300 L 326 274 L 340 286 L 455 286 L 474 276 L 488 296 L 502 272 L 516 286 L 646 286"
+        fill="none" stroke="url(#waveGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+  <path d="M 34 286 L 120 286 L 140 272 L 154 298 L 168 276 L 182 286 L 280 286 L 296 270 L 312 300 L 326 274 L 340 286 L 455 286 L 474 276 L 488 296 L 502 272 L 516 286 L 646 286"
+        fill="none" stroke="url(#waveGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="wave"/>
+
+  <g fill="none" stroke="#00f0ff" stroke-width="1.4" stroke-linecap="square" opacity="0.65"><path d="M 14 25 L 14 14 L 25 14"/><path d="M 655 14 L 666 14 L 666 25"/><path d="M 14 293 L 14 304 L 25 304"/><path d="M 655 304 L 666 304 L 666 293"/></g>
+</svg>
