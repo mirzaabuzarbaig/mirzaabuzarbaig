@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/mirzaabuzarbaig">
-  <img src="assets/grimoire/hero-grimoire.svg" width="100%" alt="Mirza Abuzar Baig — A Developer's Journey Through the Clover Kingdom. Computer Science Student, Software Developer, Builder." />
+  <img src="assets/grimoire/animations/grimoire-hero.gif" width="100%" alt="Animated Black Clover-inspired Grimoire opening with emerald energy, five-leaf clover sigil, and floating runes revealing Mirza Abuzar Baig — Software Developer | Creator | Problem Solver" />
 </a>
 
 </div>
@@ -9,12 +9,12 @@
 <br />
 
 <div align="center">
-  <img src="assets/grimoire/clover-divider.svg" width="90%" alt="" />
+  <img src="assets/grimoire/animations/mana-divider.gif" width="94%" alt="" />
 </div>
 
-## I. The Developer
+## I. About Me — The Mage Behind the Grimoire
 
-I'm **Mirza Abuzar Baig**, pursuing a **B.Tech in Computer Science (Data Science)** at **MLR Institute of Technology**.
+I'm **Mirza Abuzar Baig**, pursuing a **B.Tech in Computer Science (Data Science)** at **MLR Institute of Technology, Hyderabad**.
 
 I enjoy software development, full-stack engineering, and turning practical ideas into working applications. Most of my time goes into building with **Java, Python, and JavaScript** alongside modern web frameworks, databases, and retrieval-augmented AI systems.
 
@@ -23,10 +23,10 @@ This repository is kept like a working Grimoire — a quiet place where the tool
 <br />
 
 <div align="center">
-  <img src="assets/grimoire/clover-divider.svg" width="90%" alt="" />
+  <img src="assets/grimoire/animations/mana-divider.gif" width="94%" alt="" />
 </div>
 
-## II. The Grimoire — My Arsenal
+## II. Skills — My Magical Arsenal
 
 <sub>Technologies I work with across coursework, experiments, and shipped projects.</sub>
 
@@ -43,10 +43,10 @@ This repository is kept like a working Grimoire — a quiet place where the tool
 <br />
 
 <div align="center">
-  <img src="assets/grimoire/clover-divider.svg" width="90%" alt="" />
+  <img src="assets/grimoire/animations/mana-divider.gif" width="94%" alt="" />
 </div>
 
-## III. Chronicles of Creation
+## III. Projects — My Creations
 
 <sub>Completed builds recorded from the archive.</sub>
 
@@ -110,10 +110,24 @@ This repository is kept like a working Grimoire — a quiet place where the tool
 <br />
 
 <div align="center">
-  <img src="assets/grimoire/clover-divider.svg" width="90%" alt="" />
+  <img src="assets/grimoire/animations/mana-divider.gif" width="94%" alt="" />
 </div>
 
-## IV. Progression
+## IV. Education — My Journey
+
+| Chapter | Focus | Details |
+| :---: | :--- | :--- |
+| **I** | **Education** | **B.Tech Computer Science (Data Science)** — MLR Institute of Technology, Hyderabad |
+| **II** | **Core Craft** | Building full-stack web applications and backend APIs with Java, Python, JavaScript, and SQL |
+| **III** | **Applied AI** | Exploring retrieval-augmented generation, LangGraph agent workflows, ChromaDB, and Gemini |
+
+<br />
+
+<div align="center">
+  <img src="assets/grimoire/animations/mana-divider.gif" width="94%" alt="" />
+</div>
+
+## V. GitHub Statistics — My Magic Power
 
 <sub>Measured directly from public GitHub activity.</sub>
 
@@ -136,14 +150,14 @@ This repository is kept like a working Grimoire — a quiet place where the tool
 <br />
 
 <div align="center">
-  <img src="assets/grimoire/clover-divider.svg" width="90%" alt="" />
+  <img src="assets/grimoire/animations/mana-divider.gif" width="94%" alt="" />
 </div>
 
-## V. The Clover Seal
+## VI. Contact — Join My Journey
 
 <div align="center">
   <a href="https://github.com/mirzaabuzarbaig">
-    <img src="assets/grimoire/clover-seal.svg" width="96" alt="Four-leaf clover wax seal linking to Mirza Abuzar Baig's GitHub profile" />
+    <img src="assets/grimoire/animations/clover-seal.gif" width="112" alt="Animated rotating five-leaf clover seal linking to Mirza Abuzar Baig's GitHub profile" />
   </a>
   <p>
     <a href="https://github.com/mirzaabuzarbaig"><b>GitHub — @mirzaabuzarbaig</b></a>
@@ -154,8 +168,8 @@ This repository is kept like a working Grimoire — a quiet place where the tool
 
 <div align="center">
   <a href="https://github.com/mirzaabuzarbaig/mirzaabuzarbaig">
-    <img src="assets/grimoire/closing-grimoire.jpg" width="100%" alt="Closed ancient green grimoire resting beside a flickering candle and wax seal — The journey has just begun." />
+    <img src="assets/grimoire/animations/closing-grimoire.gif" width="100%" alt="Animated candlelit ancient green grimoire with rising emerald dust motes — The journey has just begun." />
   </a>
 </div>
 
-<!-- Static hero fallback preserved at assets/grimoire/hero-grimoire.jpg -->
+<!-- Static fallbacks preserved at assets/grimoire/hero-grimoire.jpg, assets/grimoire/clover-seal.svg, assets/grimoire/clover-divider.svg, and assets/grimoire/closing-grimoire.jpg -->
