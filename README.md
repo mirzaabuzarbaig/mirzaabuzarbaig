@@ -1,164 +1,161 @@
 <div align="center">
 
-<!-- Animated Cyberpunk Hero Banner -->
 <a href="https://github.com/mirzaabuzarbaig">
-  <img src="assets/hero-banner.svg" width="100%" alt="Mirza Abuzar Baig — Cyberpunk Developer Hero Banner" />
+  <img src="assets/grimoire/hero-grimoire.svg" width="100%" alt="Mirza Abuzar Baig — A Developer's Journey Through the Clover Kingdom. Computer Science Student, Software Developer, Builder." />
 </a>
 
-<br />
-
-<!-- Animated Typing Introduction -->
-<img src="assets/typing-intro.svg" width="100%" alt="Animated typing introduction: Building AI-powered full-stack platforms, Designing Agentic RAG & LangGraph workflows" />
-
 </div>
 
 <br />
-
-<img src="assets/section-divider.svg" width="100%" alt="" />
-
-## `01 //` Illustrated Developer Identity
-
-<p align="center">
-  <a href="https://github.com/mirzaabuzarbaig">
-    <img src="assets/developer-avatar-framed.svg" width="33%" alt="Custom illustrated cyberpunk developer avatar of Mirza Abuzar Baig" />
-  </a>
-  <img src="assets/identity-card.svg" width="65%" alt="Developer identity telemetry card for Mirza Abuzar Baig" />
-</p>
-
-> **Note:** A standalone pure-vector fallback portrait is also maintained at [`assets/developer-avatar.svg`](assets/developer-avatar.svg), and the original portrait artwork lives at [`assets/developer-avatar.jpg`](assets/developer-avatar.jpg).
-
-<img src="assets/section-divider.svg" width="100%" alt="" />
-
-## `02 //` About Me
-
-```text
-mirza@cybergrid:~$ cat ./about.sys
-
-  > Developer based in India building AI-powered full-stack applications
-    and agentic workflows.
-  > Focused on bridging LLM reasoning (LangChain, LangGraph, Gemini API,
-    ChromaDB) with dependable backend APIs and clean web interfaces.
-  > Recent builds span travel planning & cost optimization (VOYA AI),
-    natural-language schedule management (Agentic RAG Schedule Assistant),
-    and smart ration & food redistribution systems (FoodForAll, KindHarvest).
-
-mirza@cybergrid:~$ _
-```
-
-<img src="assets/section-divider.svg" width="100%" alt="" />
-
-## `03 //` Technology Stack
 
 <div align="center">
-  <img src="assets/tech-stack.svg" width="100%" alt="Animated technology stack matrix: Python, Java, JavaScript, TypeScript, LangChain, LangGraph, Gemini API, ChromaDB, React, Vite, Tailwind CSS, shadcn/ui, Streamlit, Spring Boot, Node.js, Express, Flask, PostgreSQL, MySQL, Supabase, Docker, Git, GitHub Actions, Vercel, Netlify" />
+  <img src="assets/grimoire/clover-divider.svg" width="90%" alt="" />
 </div>
 
-<img src="assets/section-divider.svg" width="100%" alt="" />
+## I. The Developer
 
-## `04 //` Featured Projects
+I'm **Mirza Abuzar Baig**, pursuing a **B.Tech in Computer Science (Data Science)** at **MLR Institute of Technology**.
 
-<div align="center">
+I enjoy software development, full-stack engineering, and turning practical ideas into working applications. Most of my time goes into building with **Java, Python, and JavaScript** alongside modern web frameworks, databases, and retrieval-augmented AI systems.
 
-<!-- Wide Hero Featured Card: VOYA AI -->
-<a href="https://github.com/mirzaabuzarbaig/VOYA-AI">
-  <img src="assets/project-voya-ai.svg" width="100%" alt="VOYA AI — AI-Powered Travel Planning & Cost Optimization Platform" />
-</a>
+This repository is kept like a working Grimoire — a quiet place where the tools I've studied, the projects I've finished, and the commits along the way are recorded page by page.
 
 <br />
 
-<!-- 2-Up Showcase: Agentic RAG Schedule Assistant & FoodForAll -->
-<p align="center">
-  <a href="https://github.com/mirzaabuzarbaig/agentic-rag-schedule-assistant">
-    <img src="assets/project-agentic-rag.svg" width="49%" alt="Agentic RAG Schedule Assistant — LangGraph, Gemini API & ChromaDB" />
-  </a>
-  <a href="https://github.com/mirzaabuzarbaig/FoodForAll">
-    <img src="assets/project-foodforall.svg" width="49%" alt="FoodForAll — Smart Ration Shop Distribution & ML Management System" />
-  </a>
-</p>
-
+<div align="center">
+  <img src="assets/grimoire/clover-divider.svg" width="90%" alt="" />
 </div>
 
-**Direct Links**
-- **VOYA AI** — [Repository](https://github.com/mirzaabuzarbaig/VOYA-AI) · [Live Demo](https://voya-ai-black.vercel.app)
-- **Agentic RAG Schedule Assistant** — [Repository](https://github.com/mirzaabuzarbaig/agentic-rag-schedule-assistant)
-- **FoodForAll** — [Repository](https://github.com/mirzaabuzarbaig/FoodForAll) · [Live Demo](https://food-for-all-two.vercel.app)
+## II. The Grimoire — My Arsenal
+
+<sub>Technologies I work with across coursework, experiments, and shipped projects.</sub>
+
+<br />
+
+| Tome | Discipline | Entries |
+| :---: | :--- | :--- |
+| **I** | **Programming Languages** | Java · Python · C · JavaScript · SQL · R |
+| **II** | **Frontend** | HTML · CSS · React · TypeScript · Tailwind CSS |
+| **III** | **Backend** | Flask · Spring Boot · FastAPI · REST APIs |
+| **IV** | **Databases** | MySQL · PostgreSQL · ChromaDB |
+| **V** | **Tools** | Git · GitHub · VS Code · IntelliJ IDEA |
+
+<br />
+
+<div align="center">
+  <img src="assets/grimoire/clover-divider.svg" width="90%" alt="" />
+</div>
+
+## III. Chronicles of Creation
+
+<sub>Completed builds recorded from the archive.</sub>
+
+<br />
+
+<table>
+  <tr>
+    <td width="44%" valign="middle">
+      <a href="https://github.com/mirzaabuzarbaig/VOYA-AI">
+        <img src="assets/grimoire/quest-voya-ai.jpg" width="100%" alt="Illustrated antique kingdom map with emerald travel route and brass compass representing VOYA AI" />
+      </a>
+    </td>
+    <td width="56%" valign="middle">
+      <sub>QUEST I</sub>
+      <h3><a href="https://github.com/mirzaabuzarbaig/VOYA-AI">VOYA AI</a></h3>
+      <p>An AI-powered travel planner that helps users generate personalized travel itineraries based on destinations, dates, and interests.</p>
+      <p><b>Stack:</b> React · Python · Spring Boot · FastAPI · PostgreSQL</p>
+      <p><a href="https://github.com/mirzaabuzarbaig/VOYA-AI"><b>View Repository &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://voya-ai-black.vercel.app">Live Application</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="44%" valign="middle">
+      <a href="https://github.com/mirzaabuzarbaig/agentic-rag-schedule-assistant">
+        <img src="assets/grimoire/quest-agentic-rag.jpg" width="100%" alt="Illustrated open parchment ledger with brass hourglass and hovering quill representing Agentic RAG Schedule Assistant" />
+      </a>
+    </td>
+    <td width="56%" valign="middle">
+      <sub>QUEST II</sub>
+      <h3><a href="https://github.com/mirzaabuzarbaig/agentic-rag-schedule-assistant">Agentic RAG Schedule Assistant</a></h3>
+      <p>An intelligent schedule assistant using retrieval-augmented generation and agentic workflows to retrieve and update schedule information.</p>
+      <p><b>Stack:</b> Python · Streamlit · LangGraph · LangChain · ChromaDB · Gemini</p>
+      <p><a href="https://github.com/mirzaabuzarbaig/agentic-rag-schedule-assistant"><b>View Repository &rarr;</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="44%" valign="middle">
+      <a href="https://github.com/mirzaabuzarbaig/FoodForAll">
+        <img src="assets/grimoire/quest-foodforall.jpg" width="100%" alt="Illustrated lantern-lit harvest storehouse with brass scale, wheat basket, and supply ledger representing FoodForAll" />
+      </a>
+    </td>
+    <td width="56%" valign="middle">
+      <sub>QUEST III</sub>
+      <h3><a href="https://github.com/mirzaabuzarbaig/FoodForAll">FoodForAll</a></h3>
+      <p>A digital ration management application supporting beneficiary management, ration issuance, administrative operations, and data-driven predictions.</p>
+      <p><b>Stack:</b> Node.js · Express · Python · Flask · MySQL</p>
+      <p><a href="https://github.com/mirzaabuzarbaig/FoodForAll"><b>View Repository &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://food-for-all-two.vercel.app">Live Application</a></p>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><b>More Public Repositories</b></summary>
+<summary>Additional works in the archive</summary>
 <br />
 
-| Repository | Description | Links |
-| :--- | :--- | :--- |
-| **KindHarvest** | AI-powered food donation platform (React, TypeScript, Tailwind CSS, shadcn/ui, Supabase) | [Repo](https://github.com/mirzaabuzarbaig/KindHarvest) · [Live](https://kindharvest.netlify.app/) |
-| **langchain** | Python experiments with LangChain workflows | [Repo](https://github.com/mirzaabuzarbaig/langchain) |
-| **rag** | Python Retrieval-Augmented Generation explorations | [Repo](https://github.com/mirzaabuzarbaig/rag) |
+- **[KindHarvest](https://github.com/mirzaabuzarbaig/KindHarvest)** — AI-powered food donation platform ([Live App](https://kindharvest.netlify.app/))
+- **[langchain](https://github.com/mirzaabuzarbaig/langchain)** — Python explorations with LangChain workflows
+- **[rag](https://github.com/mirzaabuzarbaig/rag)** — Python Retrieval-Augmented Generation experiments
 
 </details>
 
-<img src="assets/section-divider.svg" width="100%" alt="" />
-
-## `05 //` GitHub Telemetry & Language Matrix
-
-<p align="center">
-  <a href="https://github.com/mirzaabuzarbaig?tab=repositories">
-    <img src="assets/github-stats.svg" width="49%" alt="Live GitHub statistics card for mirzaabuzarbaig" />
-  </a>
-  <a href="https://github.com/mirzaabuzarbaig?tab=repositories">
-    <img src="assets/language-stats.svg" width="49%" alt="Byte-weighted programming language distribution across public repositories" />
-  </a>
-</p>
-
-<img src="assets/section-divider.svg" width="100%" alt="" />
-
-## `06 //` Animated Contribution Snake
+<br />
 
 <div align="center">
-  <a href="https://github.com/mirzaabuzarbaig">
-    <img src="assets/cyber-snake.svg" width="100%" alt="Animated cyberpunk contribution snake traversing mirzaabuzarbaig's contribution grid" />
-  </a>
+  <img src="assets/grimoire/clover-divider.svg" width="90%" alt="" />
 </div>
 
-<p align="center">
-  <sub>Automatically refreshed every 12 hours by <a href=".github/workflows/snake.yml"><code>snake.yml</code></a> &amp; <a href=".github/workflows/update-profile.yml"><code>update-profile.yml</code></a> using live GitHub data.</sub>
-</p>
+## IV. Progression
 
-<img src="assets/section-divider.svg" width="100%" alt="" />
-
-## `07 //` Contribution Activity Pulse
-
-<div align="center">
-  <img src="assets/activity-pulse.svg" width="100%" alt="Monthly public commit velocity and top active repositories chart" />
-</div>
-
-<img src="assets/section-divider.svg" width="100%" alt="" />
-
-## `08 //` Connect & Explore
-
-<p align="center">
-  <a href="https://github.com/mirzaabuzarbaig">
-    <img src="assets/social-github.svg" width="19%" alt="GitHub profile: @mirzaabuzarbaig" />
-  </a>
-  <a href="https://voya-ai-black.vercel.app">
-    <img src="assets/social-voya.svg" width="19%" alt="VOYA AI Live Demo" />
-  </a>
-  <a href="https://food-for-all-two.vercel.app">
-    <img src="assets/social-foodforall.svg" width="19%" alt="FoodForAll Live Demo" />
-  </a>
-  <a href="https://kindharvest.netlify.app/">
-    <img src="assets/social-kindharvest.svg" width="19%" alt="KindHarvest Live Demo" />
-  </a>
-  <a href="https://github.com/mirzaabuzarbaig/mirzaabuzarbaig/issues/new">
-    <img src="assets/social-connect.svg" width="19%" alt="Say Hi by opening a GitHub Issue" />
-  </a>
-</p>
+<sub>Measured directly from public GitHub activity.</sub>
 
 <br />
 
-<!-- Futuristic Terminal Footer -->
 <div align="center">
-  <a href="https://github.com/mirzaabuzarbaig/mirzaabuzarbaig">
-    <img src="assets/footer-terminal.svg" width="100%" alt="Futuristic terminal footer: Thanks for visiting — let's build something intelligent." />
+  <a href="https://github.com/mirzaabuzarbaig?tab=repositories">
+    <img src="assets/grimoire/progression-record.svg" width="100%" alt="GitHub guild record and byte-weighted language distribution for mirzaabuzarbaig" />
   </a>
 </div>
 
-<!-- Maintainability note: edit config/*.json and run `python scripts/generate_all.py` (see docs/ARCHITECTURE.md) -->
+<br />
+
+<div align="center">
+  <a href="https://github.com/mirzaabuzarbaig">
+    <img src="assets/grimoire/progression-chronicle.svg" width="100%" alt="53-week GitHub contribution chronicle rendered in deep forest green and emerald tones" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/grimoire/clover-divider.svg" width="90%" alt="" />
+</div>
+
+## V. The Clover Seal
+
+<div align="center">
+  <a href="https://github.com/mirzaabuzarbaig">
+    <img src="assets/grimoire/clover-seal.svg" width="96" alt="Four-leaf clover wax seal linking to Mirza Abuzar Baig's GitHub profile" />
+  </a>
+  <p>
+    <a href="https://github.com/mirzaabuzarbaig"><b>GitHub — @mirzaabuzarbaig</b></a>
+  </p>
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/mirzaabuzarbaig/mirzaabuzarbaig">
+    <img src="assets/grimoire/closing-grimoire.jpg" width="100%" alt="Closed ancient green grimoire resting beside a flickering candle and wax seal — The journey has just begun." />
+  </a>
+</div>
+
+<!-- Static hero fallback preserved at assets/grimoire/hero-grimoire.jpg -->

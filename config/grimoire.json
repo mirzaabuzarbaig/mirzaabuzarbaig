@@ -1,0 +1,86 @@
+{
+  "username": "mirzaabuzarbaig",
+  "github_url": "https://github.com/mirzaabuzarbaig",
+  "repository": "mirzaabuzarbaig/mirzaabuzarbaig",
+  "display_name": "MIRZA ABUZAR BAIG",
+  "subtitle": "A Developer's Journey Through the Clover Kingdom",
+  "role_line": "Computer Science Student  |  Software Developer  |  Builder",
+  "education": {
+    "degree": "B.Tech Computer Science (Data Science)",
+    "institution": "MLR Institute of Technology"
+  },
+  "palette": {
+    "near_black": "#0B0F0D",
+    "forest_deep": "#10251C",
+    "forest_mid": "#153226",
+    "emerald": "#238B57",
+    "emerald_soft": "#3DA370",
+    "emerald_bright": "#5CC08C",
+    "parchment": "#E8DCC0",
+    "parchment_soft": "#D3C5A3",
+    "gold": "#B99A55",
+    "gold_soft": "#8F7742",
+    "sage": "#89968A",
+    "line_subtle": "#243B30"
+  },
+  "arsenal": [
+    {
+      "numeral": "I",
+      "category": "Programming Languages",
+      "items": ["Java", "Python", "C", "JavaScript", "SQL", "R"]
+    },
+    {
+      "numeral": "II",
+      "category": "Frontend",
+      "items": ["HTML", "CSS", "React", "TypeScript", "Tailwind CSS"]
+    },
+    {
+      "numeral": "III",
+      "category": "Backend",
+      "items": ["Flask", "Spring Boot", "FastAPI", "REST APIs"]
+    },
+    {
+      "numeral": "IV",
+      "category": "Databases",
+      "items": ["MySQL", "PostgreSQL", "ChromaDB"]
+    },
+    {
+      "numeral": "V",
+      "category": "Tools",
+      "items": ["Git", "GitHub", "VS Code", "IntelliJ IDEA"]
+    }
+  ],
+  "quests": [
+    {
+      "numeral": "QUEST I",
+      "id": "voya-ai",
+      "title": "VOYA AI",
+      "image": "assets/grimoire/quest-voya-ai.jpg",
+      "description": "An AI-powered travel planner that helps users generate personalized travel itineraries based on destinations, dates, and interests.",
+      "technologies": "React · Python · Spring Boot · FastAPI · PostgreSQL",
+      "repo_url": "https://github.com/mirzaabuzarbaig/VOYA-AI",
+      "live_url": "https://voya-ai-black.vercel.app"
+    },
+    {
+      "numeral": "QUEST II",
+      "id": "agentic-rag",
+      "title": "Agentic RAG Schedule Assistant",
+      "image": "assets/grimoire/quest-agentic-rag.jpg",
+      "description": "An intelligent schedule assistant using retrieval-augmented generation and agentic workflows to retrieve and update schedule information.",
+      "technologies": "Python · Streamlit · LangGraph · LangChain · ChromaDB · Gemini",
+      "repo_url": "https://github.com/mirzaabuzarbaig/agentic-rag-schedule-assistant",
+      "live_url": ""
+    },
+    {
+      "numeral": "QUEST III",
+      "id": "foodforall",
+      "title": "FoodForAll",
+      "image": "assets/grimoire/quest-foodforall.jpg",
+      "description": "A digital ration management application supporting beneficiary management, ration issuance, administrative operations, and data-driven predictions.",
+      "technologies": "Node.js · Express · Python · Flask · MySQL",
+      "repo_url": "https://github.com/mirzaabuzarbaig/FoodForAll",
+      "live_url": "https://food-for-all-two.vercel.app"
+    }
+  ],
+  "closing_message": "THE JOURNEY HAS JUST BEGUN."
+}
