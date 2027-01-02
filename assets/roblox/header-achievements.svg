@@ -18,7 +18,7 @@
     <rect x="0" y="0" width="36" height="36" rx="9" fill="#0F172A" stroke="#FFD84D" stroke-width="2"/>
     <polygon points="18,7 21.5,14 29,15 23.5,20 25,28 18,24 11,28 12.5,20 7,15 14.5,14" fill="#FFD84D"/>
   </g>
-  <text x="76" y="26" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFD84D" letter-spacing="1.6">SECTION 06</text>
+  <text x="76" y="26" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFD84D" letter-spacing="1.6">SECTION 05</text>
   <text x="76" y="45" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="900" fill="#F8FAFC" letter-spacing="0.6">ACHIEVEMENTS</text>
   <rect x="734" y="16" width="206" height="26" rx="13" fill="#0F172A" stroke="#FFD84D" stroke-opacity="0.55" stroke-width="1.5"/>
   <text x="837" y="33" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#CBD5E1" text-anchor="middle">CERTIFICATIONS</text>

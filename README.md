@@ -40,38 +40,30 @@
   <img src="assets/roblox/section-divider.svg" width="96%" alt="" />
 </div>
 
-<a id="development-world"></a>
+<a id="inventory"></a>
 <div align="center">
-  <img src="assets/roblox/header-zones.svg" width="100%" alt="My Development World — What I Do" />
+  <img src="assets/roblox/header-inventory.svg" width="100%" alt="My Inventory — Skill Stack" />
 </div>
 
 <br />
 
-<table>
-  <tr>
-    <td width="33.3%" align="center" valign="top">
-      <img src="assets/roblox/zone-fullstack.gif" width="100%" alt="Animated Roblox developer zone showing a blocky developer working at dual Frontend UI and API Server monitors beside assembling app blocks" />
-      <br />
-      <sub><code>ZONE 01</code></sub>
-      <h3>Full Stack Development</h3>
-      <p><sub>Building responsive user interfaces paired with structured APIs, authentication, and relational databases.</sub></p>
-    </td>
-    <td width="33.3%" align="center" valign="top">
-      <img src="assets/roblox/zone-web.gif" width="100%" alt="Animated Roblox web solutions zone showing a blocky builder connecting UI, API, DB, and App platforms with moving data packets" />
-      <br />
-      <sub><code>ZONE 02</code></sub>
-      <h3>Web Solutions</h3>
-      <p><sub>Connecting frontend components, REST services, cloud deployments, and practical end-to-end application workflows.</sub></p>
-    </td>
-    <td width="33.3%" align="center" valign="top">
-      <img src="assets/roblox/zone-automation.gif" width="100%" alt="Animated Roblox futuristic AI laboratory showing a glowing neural core, orbiting helper drone, workflow machine, and developer scientist avatar" />
-      <br />
-      <sub><code>ZONE 03</code></sub>
-      <h3>Automation &amp; AI</h3>
-      <p><sub>Designing retrieval-augmented generation pipelines, LangGraph agent workflows, and automated software systems.</sub></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="assets/roblox/inventory.svg" width="100%" alt="Roblox-style developer inventory organizing 22 technical skills across Languages (Java, Python, C, JavaScript, SQL, R), Frontend (HTML, CSS, React, TypeScript, Tailwind CSS), Backend (Flask, Spring Boot, FastAPI, REST APIs), Databases (MySQL, PostgreSQL, ChromaDB), and Tools (Git, GitHub, VS Code, IntelliJ IDEA)" />
+</div>
+
+<details>
+<summary><b>View plain-text inventory table</b></summary>
+<br />
+
+| Category | Items |
+| :--- | :--- |
+| **Languages** | Java · Python · C · JavaScript · SQL · R |
+| **Frontend** | HTML · CSS · React · TypeScript · Tailwind CSS |
+| **Backend** | Flask · Spring Boot · FastAPI · REST APIs |
+| **Databases** | MySQL · PostgreSQL · ChromaDB |
+| **Tools** | Git · GitHub · VS Code · IntelliJ IDEA |
+
+</details>
 
 <br />
 
@@ -157,37 +149,6 @@
   <img src="assets/roblox/section-divider.svg" width="96%" alt="" />
 </div>
 
-<a id="inventory"></a>
-<div align="center">
-  <img src="assets/roblox/header-inventory.svg" width="100%" alt="My Inventory — Skill Stack" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="assets/roblox/inventory.svg" width="100%" alt="Roblox-style developer inventory organizing 22 technical skills across Languages (Java, Python, C, JavaScript, SQL, R), Frontend (HTML, CSS, React, TypeScript, Tailwind CSS), Backend (Flask, Spring Boot, FastAPI, REST APIs), Databases (MySQL, PostgreSQL, ChromaDB), and Tools (Git, GitHub, VS Code, IntelliJ IDEA)" />
-</div>
-
-<details>
-<summary><b>View plain-text inventory table</b></summary>
-<br />
-
-| Category | Items |
-| :--- | :--- |
-| **Languages** | Java · Python · C · JavaScript · SQL · R |
-| **Frontend** | HTML · CSS · React · TypeScript · Tailwind CSS |
-| **Backend** | Flask · Spring Boot · FastAPI · REST APIs |
-| **Databases** | MySQL · PostgreSQL · ChromaDB |
-| **Tools** | Git · GitHub · VS Code · IntelliJ IDEA |
-
-</details>
-
-<br />
-
-<div align="center">
-  <img src="assets/roblox/section-divider.svg" width="96%" alt="" />
-</div>
-
 <a id="journey"></a>
 <div align="center">
   <img src="assets/roblox/header-journey.svg" width="100%" alt="Player Journey — Education" />
@@ -196,7 +157,7 @@
 <br />
 
 <div align="center">
-  <img src="assets/roblox/journey-map.gif" width="100%" alt="Animated Roblox obby progression map with a blocky developer character hopping across four floating checkpoint islands: Core Foundations, B.Tech Computer Science (Data Science) at MLR Institute of Technology Hyderabad, Full Stack Web and APIs, and AI and Automation" />
+  <img src="assets/roblox/journey-map.png" width="100%" alt="Static Roblox-style progression map with four floating checkpoint islands: Core Foundations, B.Tech Computer Science (Data Science) at MLR Institute of Technology Hyderabad, Full Stack Web and APIs, and AI and Automation" />
 </div>
 
 | Checkpoint | Stage | Focus |

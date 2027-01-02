@@ -18,7 +18,7 @@
     <rect x="0" y="0" width="36" height="36" rx="9" fill="#0F172A" stroke="#00B06F" stroke-width="2"/>
     <circle cx="11" cy="24" r="4" fill="#F5B700"/><circle cx="25" cy="12" r="4" fill="#00E096"/><path d="M14 21L22 15" stroke="#FFFFFF" stroke-width="2.2"/>
   </g>
-  <text x="76" y="26" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#00B06F" letter-spacing="1.6">SECTION 05</text>
+  <text x="76" y="26" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#00B06F" letter-spacing="1.6">SECTION 04</text>
   <text x="76" y="45" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="900" fill="#F8FAFC" letter-spacing="0.6">PLAYER JOURNEY</text>
   <rect x="734" y="16" width="206" height="26" rx="13" fill="#0F172A" stroke="#00B06F" stroke-opacity="0.55" stroke-width="1.5"/>
   <text x="837" y="33" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#CBD5E1" text-anchor="middle">EDUCATION</text>

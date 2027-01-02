@@ -255,62 +255,73 @@ def skill_icon(name: str, accent: str) -> str:
 
 
 def build_inventory(cfg: dict[str, Any]) -> str:
+    """Clean, high-readability Roblox Backpack/Inventory SVG with uniform 3-column slots."""
     cats = cfg["inventory"]
-    # Tabs bar
+    vw = 840
+
+    # Clean top category summary pills (sized & spaced evenly across 840px)
     tabs = [
-        '<rect x="24" y="18" width="96" height="28" rx="8" fill="#00B06F"/>',
-        f'<text x="72" y="36" font-family="{FONT_SANS}" font-size="11" font-weight="900" fill="#0F172A" text-anchor="middle">ALL ITEMS (22)</text>',
+        '<rect x="22" y="18" width="128" height="32" rx="8" fill="#00B06F"/>',
+        f'<text x="86" y="38.5" font-family="{FONT_SANS}" font-size="12.5" font-weight="900" fill="#0F172A" text-anchor="middle">ALL ITEMS (22)</text>',
     ]
-    tx = 130
+    tx = 162
     for c in cats:
-        tw = max(92, len(c["title"]) * 8.5 + 32)
-        tabs.append(f'<rect x="{tx}" y="18" width="{tw:.0f}" height="28" rx="8" fill="#1E2530" stroke="{c["accent"]}" stroke-width="1.5"/>')
-        tabs.append(f'<circle cx="{tx + 14}" cy="32" r="4" fill="{c["accent"]}"/>')
-        tabs.append(f'<text x="{tx + tw / 2 + 6:.0f}" y="36" font-family="{FONT_SANS}" font-size="10.5" font-weight="800" fill="#E2E8F0" text-anchor="middle">{esc(c["title"].upper())}</text>')
+        tw = max(106, len(c["title"]) * 9.5 + 38)
+        tabs.append(f'<rect x="{tx:.0f}" y="18" width="{tw:.0f}" height="32" rx="8" fill="#1E2530" stroke="{c["accent"]}" stroke-width="1.6"/>')
+        tabs.append(f'<circle cx="{tx + 16:.0f}" cy="34" r="4.5" fill="{c["accent"]}"/>')
+        tabs.append(f'<text x="{tx + tw / 2 + 7:.0f}" y="38.5" font-family="{FONT_SANS}" font-size="11.5" font-weight="800" fill="#E2E8F0" text-anchor="middle">{esc(c["title"].upper())}</text>')
         tx += tw + 10
 
-    # Category rows with glossy beveled Roblox inventory slots
+    # Category panels with spacious, unclipped 3-column uniform inventory slots
+    cols = 3
+    slot_w = 242
+    slot_h = 68
+    gap_x = 16
+    gap_y = 12
+    panel_x = 22
+    panel_w = vw - 44  # 796px
+    grid_x = panel_x + 19  # (796 - (242*3 + 16*2)) / 2 = 19px symmetric margins!
+
     rows_svg = []
-    cur_y = 66
+    cur_y = 68
     for c in cats:
         accent = c["accent"]
         items = c["items"]
-        rows_svg.append(f'<rect x="24" y="{cur_y}" width="912" height="106" rx="12" fill="#191F29" stroke="#2D3748" stroke-width="1.5"/>')
-        rows_svg.append(f'<rect x="24" y="{cur_y + 10}" width="5" height="86" rx="2.5" fill="{accent}"/>')
-        rows_svg.append(f'<text x="42" y="{cur_y + 24}" font-family="{FONT_SANS}" font-size="12.5" font-weight="900" fill="#F8FAFC" letter-spacing="0.8">{esc(c["title"].upper())}</text>')
-        rows_svg.append(f'<rect x="198" y="{cur_y + 10}" width="84" height="18" rx="9" fill="#0F172A" stroke="{accent}" stroke-width="1.2"/>')
-        rows_svg.append(f'<text x="240" y="{cur_y + 22.5}" font-family="{FONT_MONO}" font-size="8.8" font-weight="700" fill="{accent}" text-anchor="middle">{esc(c["rarity"])}</text>')
+        n_rows = (len(items) + cols - 1) // cols
+        panel_h = 46 + n_rows * slot_h + (n_rows - 1) * gap_y + 18
 
-        slot_w = 132
-        slot_h = 58
-        gap = 12
-        sx = 42
-        sy = cur_y + 36
-        for item in items:
+        rows_svg.append(f'<rect x="{panel_x}" y="{cur_y}" width="{panel_w}" height="{panel_h}" rx="12" fill="#191F29" stroke="#2D3748" stroke-width="1.6"/>')
+        rows_svg.append(f'<rect x="{panel_x}" y="{cur_y + 12}" width="5" height="{panel_h - 24}" rx="2.5" fill="{accent}"/>')
+        rows_svg.append(f'<text x="{grid_x}" y="{cur_y + 28}" font-family="{FONT_SANS}" font-size="14.5" font-weight="900" fill="#F8FAFC" letter-spacing="0.9">{esc(c["title"].upper())}</text>')
+        rows_svg.append(f'<rect x="{panel_x + panel_w - 116}" y="{cur_y + 12}" width="97" height="22" rx="11" fill="#0F172A" stroke="{accent}" stroke-width="1.4"/>')
+        rows_svg.append(f'<text x="{panel_x + panel_w - 67.5:.1f}" y="{cur_y + 27}" font-family="{FONT_MONO}" font-size="9.8" font-weight="800" fill="{accent}" text-anchor="middle">{esc(c["rarity"])}</text>')
+
+        for idx, item in enumerate(items):
+            r = idx // cols
+            col = idx % cols
+            sx = grid_x + col * (slot_w + gap_x)
+            sy = cur_y + 44 + r * (slot_h + gap_y)
             rows_svg.append(f'<g transform="translate({sx} {sy})">')
-            rows_svg.append(f'<rect x="0" y="0" width="{slot_w}" height="{slot_h}" rx="10" fill="#0F151F" stroke="{accent}" stroke-opacity="0.72" stroke-width="1.6"/>')
-            rows_svg.append(f'<rect x="2" y="2" width="{slot_w - 4}" height="18" rx="8" fill="#FFFFFF" opacity="0.06"/>')
-            # Rarity bottom bar glow
-            rows_svg.append(f'<rect x="10" y="{slot_h - 5}" width="{slot_w - 20}" height="3.2" rx="1.6" fill="{accent}"/>')
-            # Corner rarity gem dot
-            rows_svg.append(f'<polygon points="{slot_w - 11},6 {slot_w - 6},11 {slot_w - 11},16 {slot_w - 16},11" fill="{accent}" opacity="0.88"/>')
-            # Icon box
-            rows_svg.append(f'<rect x="8" y="10" width="34" height="34" rx="7" fill="#1A2230" stroke="#334155" stroke-width="1"/>')
-            rows_svg.append(f'<g transform="translate(9 11)">{skill_icon(item, accent)}</g>')
-            # Skill label
-            font_sz = 11.2 if len(item) <= 11 else 9.8
-            rows_svg.append(f'<text x="48" y="31" font-family="{FONT_SANS}" font-size="{font_sz}" font-weight="800" fill="#F8FAFC">{esc(item)}</text>')
+            # Clean crisp card with solid rarity border (no overlapping diamond or translucent patch)
+            rows_svg.append(f'<rect x="0" y="0" width="{slot_w}" height="{slot_h}" rx="10" fill="#0F151F" stroke="{accent}" stroke-width="1.8"/>')
+            # Subtle bottom rarity bar cleanly inset
+            rows_svg.append(f'<rect x="12" y="{slot_h - 6}" width="{slot_w - 24}" height="3" rx="1.5" fill="{accent}" opacity="0.9"/>')
+            # Spacious 44x44 icon badge with scaled vector icon
+            rows_svg.append('<rect x="12" y="10" width="44" height="44" rx="9" fill="#1A2230" stroke="#334155" stroke-width="1.2"/>')
+            rows_svg.append(f'<g transform="translate(15 13) scale(1.19)">{skill_icon(item, accent)}</g>')
+            # Large, unclipped skill label vertically centered beside icon
+            font_sz = 17 if len(item) <= 10 else 15.5
+            rows_svg.append(f'<text x="68" y="38" font-family="{FONT_SANS}" font-size="{font_sz}" font-weight="800" fill="#F8FAFC">{esc(item)}</text>')
             rows_svg.append('</g>')
-            sx += slot_w + gap
-        cur_y += 118
+        cur_y += panel_h + 14
 
     total_h = cur_y + 18
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 {total_h}" width="960" height="{total_h}" role="img" aria-label="Roblox-style developer inventory listing all 22 technical skills across Languages, Frontend, Backend, Databases, and Tools">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {vw} {total_h}" width="{vw}" height="{total_h}" role="img" aria-label="Roblox-style developer inventory listing all 22 technical skills across Languages, Frontend, Backend, Databases, and Tools">
   <style>{REDUCED_MOTION}</style>
-  <rect x="2" y="2" width="956" height="{total_h - 4}" rx="16" fill="#13171F" stroke="#334155" stroke-width="2"/>
+  <rect x="2" y="2" width="{vw - 4}" height="{total_h - 4}" rx="16" fill="#13171F" stroke="#334155" stroke-width="2"/>
   {"".join(tabs)}
   {"".join(rows_svg)}
-  <text x="934" y="{total_h - 8}" font-family="{FONT_MONO}" font-size="9.5" fill="#64748B" text-anchor="end">COLORS INDICATE CATEGORY RARITY ACCENTS • NO SELF-RATED SCORES</text>
+  <text x="{vw - 24}" y="{total_h - 8}" font-family="{FONT_MONO}" font-size="10.2" fill="#94A3B8" text-anchor="end">COLORS INDICATE CATEGORY ACCENTS • NO SELF-RATED SCORES</text>
 </svg>'''
 
 
@@ -318,6 +329,7 @@ def build_inventory(cfg: dict[str, Any]) -> str:
 # Achievements — Certifications Badges (exact 3 items)
 # ---------------------------------------------------------------------------
 def build_achievements(cfg: dict[str, Any]) -> str:
+    """Clean, simplified Roblox-inspired achievement badge cards (3 certifications)."""
     cards = []
     cw = 294
     gap = 18
@@ -349,23 +361,19 @@ def build_achievements(cfg: dict[str, Any]) -> str:
                 '<circle cx="36" cy="17" r="4" fill="#38BDF8"/>'
             )
         cards.append(f'''<g transform="translate({x} 16)">
-    <rect x="0" y="0" width="{cw}" height="196" rx="14" fill="#181E29" stroke="{acc}" stroke-width="2"/>
-    <rect x="2" y="2" width="{cw - 4}" height="46" rx="12" fill="#FFFFFF" opacity="0.05"/>
-    <rect x="0" y="189" width="{cw}" height="7" rx="3.5" fill="{acc}"/>
-    <g transform="translate({cw // 2 - 29} 20)">
-      <polygon points="29,0 56,14 56,42 29,56 2,42 2,14" fill="#0F172A" stroke="{sec}" stroke-width="3"/>
-      <polygon points="29,5 51,17 51,39 29,51 7,39 7,17" fill="{acc}" opacity="0.22"/>
+    <rect x="0" y="0" width="{cw}" height="174" rx="14" fill="#181E29" stroke="{acc}" stroke-width="1.8"/>
+    <g transform="translate({cw // 2 - 28} 18)">
+      <polygon points="28,0 54,13 54,41 28,54 2,41 2,13" fill="#0F172A" stroke="{acc}" stroke-width="2.4"/>
       {emblem}
     </g>
-    <text x="{cw // 2}" y="106" font-family="{FONT_SANS}" font-size="14.5" font-weight="900" fill="#F8FAFC" text-anchor="middle">{esc(a["title"])}</text>
-    <text x="{cw // 2}" y="128" font-family="{FONT_SANS}" font-size="12.5" font-weight="700" fill="{sec}" text-anchor="middle">{esc(a["issuer"])}</text>
-    <rect x="{cw // 2 - 76}" y="148" width="152" height="26" rx="13" fill="#0F172A" stroke="{acc}" stroke-width="1.5"/>
-    <circle cx="{cw // 2 - 58}" cy="161" r="4" fill="{acc}"/>
-    <text x="{cw // 2 + 8}" y="165" font-family="{FONT_MONO}" font-size="10" font-weight="800" fill="#E2E8F0" text-anchor="middle">BADGE UNLOCKED</text>
+    <text x="{cw // 2}" y="99" font-family="{FONT_SANS}" font-size="15.5" font-weight="800" fill="#F8FAFC" text-anchor="middle">{esc(a["title"])}</text>
+    <text x="{cw // 2}" y="121" font-family="{FONT_SANS}" font-size="13" font-weight="600" fill="{sec}" text-anchor="middle">{esc(a["issuer"])}</text>
+    <rect x="{cw // 2 - 64}" y="136" width="128" height="24" rx="12" fill="#0F172A" stroke="{acc}" stroke-width="1.2"/>
+    <text x="{cw // 2}" y="152" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="#E2E8F0" text-anchor="middle">UNLOCKED</text>
   </g>''')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 228" width="960" height="228" role="img" aria-label="Achievement badges for Python Programming on Udemy, Deloitte Australia Data Analytics Job Simulation, and Git and GitHub Essentials">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 206" width="960" height="206" role="img" aria-label="Achievement badges for Python Programming on Udemy, Deloitte Australia Data Analytics Job Simulation, and Git and GitHub Essentials">
   <style>{REDUCED_MOTION}</style>
-  <rect x="2" y="2" width="956" height="224" rx="16" fill="#12161E" stroke="#334155" stroke-width="2"/>
+  <rect x="2" y="2" width="956" height="202" rx="16" fill="#12161E" stroke="#334155" stroke-width="2"/>
   {"".join(cards)}
 </svg>'''
 
@@ -374,6 +382,7 @@ def build_achievements(cfg: dict[str, Any]) -> str:
 # Player Statistics — Live GitHub REST API Dashboard
 # ---------------------------------------------------------------------------
 def build_player_stats(snap: dict[str, Any]) -> str:
+    """Clean, simplified Roblox-inspired live GitHub statistics dashboard."""
     kpis = [
         ("PUBLIC REPOS", str(snap.get("public_repos", 0)), "#00A2FF"),
         ("FOLLOWERS", str(snap.get("followers", 0)), "#00E096"),
@@ -388,62 +397,58 @@ def build_player_stats(snap: dict[str, Any]) -> str:
     kx = 24
     for label, val, col in kpis:
         kpi_svg.append(f'<g transform="translate({kx} 52)">')
-        kpi_svg.append(f'<rect x="0" y="0" width="{kw}" height="74" rx="11" fill="#1A212D" stroke="#2F3A4B" stroke-width="1.5"/>')
-        kpi_svg.append(f'<rect x="12" y="0" width="{kw - 24}" height="4" rx="2" fill="{col}"/>')
+        kpi_svg.append(f'<rect x="0" y="0" width="{kw}" height="72" rx="11" fill="#1A212D" stroke="#2F3A4B" stroke-width="1.4"/>')
+        kpi_svg.append(f'<rect x="14" y="0" width="{kw - 28}" height="3" rx="1.5" fill="{col}"/>')
         kpi_svg.append(f'<text x="{kw // 2}" y="27" font-family="{FONT_MONO}" font-size="9.5" font-weight="700" fill="#94A3B8" text-anchor="middle">{esc(label)}</text>')
-        kpi_svg.append(f'<text x="{kw // 2}" y="56" font-family="{FONT_SANS}" font-size="23" font-weight="900" fill="#F8FAFC" text-anchor="middle">{esc(val)}</text>')
+        kpi_svg.append(f'<text x="{kw // 2}" y="55" font-family="{FONT_SANS}" font-size="24" font-weight="900" fill="#F8FAFC" text-anchor="middle">{esc(val)}</text>')
         kpi_svg.append('</g>')
         kx += kw + gap
 
-    # Left panel: Byte-weighted Languages with segmented XP-style progress bars
+    # Left panel: Byte-weighted Languages with clean solid progress bars (no segment clutter)
     langs = snap.get("languages", {})
     total_bytes = max(1, sum(langs.values()))
     top_langs = sorted(langs.items(), key=lambda x: -x[1])[:6]
     lang_rows = []
-    ly = 192
-    bar_w = 278
+    ly = 191
+    bar_w = 272
     for name, bcount in top_langs:
         pct = (bcount / total_bytes) * 100
         col = LANG_COLORS.get(name, "#38BDF8")
-        filled = max(4, round((pct / 100) * bar_w))
-        lang_rows.append(f'<text x="42" y="{ly}" font-family="{FONT_SANS}" font-size="12" font-weight="800" fill="#E2E8F0">{esc(name)}</text>')
-        lang_rows.append(f'<rect x="136" y="{ly - 11}" width="{bar_w}" height="14" rx="4" fill="#0F151F" stroke="#2D3748" stroke-width="1"/>')
-        lang_rows.append(f'<rect x="136" y="{ly - 11}" width="{filled}" height="14" rx="4" fill="{col}"/>')
-        # Subtle segmented ticks for Roblox game-bar feel
-        for seg in range(1, 10):
-            sx = 136 + (bar_w * seg) / 10
-            lang_rows.append(f'<line x1="{sx:.1f}" y1="{ly - 11}" x2="{sx:.1f}" y2="{ly + 3}" stroke="#12161E" stroke-width="1.6"/>')
-        lang_rows.append(f'<text x="466" y="{ly}" font-family="{FONT_MONO}" font-size="11.2" font-weight="700" fill="{col}" text-anchor="end">{pct:.1f}%</text>')
+        filled = max(5, round((pct / 100) * bar_w))
+        lang_rows.append(f'<text x="42" y="{ly}" font-family="{FONT_SANS}" font-size="12.5" font-weight="700" fill="#E2E8F0">{esc(name)}</text>')
+        lang_rows.append(f'<rect x="140" y="{ly - 10}" width="{bar_w}" height="12" rx="6" fill="#0F151F"/>')
+        lang_rows.append(f'<rect x="140" y="{ly - 10}" width="{filled}" height="12" rx="6" fill="{col}"/>')
+        lang_rows.append(f'<text x="466" y="{ly}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" fill="{col}" text-anchor="end">{pct:.1f}%</text>')
         ly += 27
 
-    # Right panel: Top Repositories by Commits
+    # Right panel: Top Repositories by Commits (wider label space)
     repo_c = snap.get("repo_commits", [])[:6]
     max_c = max((v for _, v in repo_c), default=1)
     repo_rows = []
-    ry = 192
-    r_bar_w = 185
+    ry = 191
+    r_bar_w = 165
     for rname, cnt in repo_c:
-        disp = rname if len(rname) <= 22 else rname[:20] + ".."
+        disp = rname if len(rname) <= 24 else "agentic-rag-assistant" if rname == "agentic-rag-schedule-assistant" else rname[:22] + ".."
         fill_w = max(6, round((cnt / max_c) * r_bar_w))
-        repo_rows.append(f'<text x="518" y="{ry}" font-family="{FONT_MONO}" font-size="10.8" font-weight="700" fill="#E2E8F0">{esc(disp)}</text>')
-        repo_rows.append(f'<rect x="692" y="{ry - 10}" width="{r_bar_w}" height="13" rx="4" fill="#0F151F" stroke="#2D3748" stroke-width="1"/>')
-        repo_rows.append(f'<rect x="692" y="{ry - 10}" width="{fill_w}" height="13" rx="4" fill="#00E096"/>')
-        repo_rows.append(f'<text x="916" y="{ry}" font-family="{FONT_MONO}" font-size="11" font-weight="800" fill="#39D98A" text-anchor="end">{cnt}</text>')
+        repo_rows.append(f'<text x="518" y="{ry}" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="#E2E8F0">{esc(disp)}</text>')
+        repo_rows.append(f'<rect x="712" y="{ry - 10}" width="{r_bar_w}" height="12" rx="6" fill="#0F151F"/>')
+        repo_rows.append(f'<rect x="712" y="{ry - 10}" width="{fill_w}" height="12" rx="6" fill="#00E096"/>')
+        repo_rows.append(f'<text x="916" y="{ry}" font-family="{FONT_MONO}" font-size="11.5" font-weight="800" fill="#39D98A" text-anchor="end">{cnt}</text>')
         ry += 27
 
     updated = snap.get("updated", "")
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 368" width="960" height="368" role="img" aria-label="GitHub player statistics dashboard showing {snap.get('public_repos',0)} public repos, {snap.get('total_commits_sampled',0)} sampled commits, and byte-weighted language breakdown">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" width="960" height="364" role="img" aria-label="GitHub player statistics dashboard showing {snap.get('public_repos',0)} public repos, {snap.get('total_commits_sampled',0)} sampled commits, and byte-weighted language breakdown">
   <style>{REDUCED_MOTION}</style>
-  <rect x="2" y="2" width="956" height="364" rx="16" fill="#12161E" stroke="#334155" stroke-width="2"/>
-  <rect x="24" y="16" width="8" height="22" rx="4" fill="#00E096"/>
-  <text x="42" y="32" font-family="{FONT_SANS}" font-size="15" font-weight="900" fill="#F8FAFC" letter-spacing="0.8">LIVE GITHUB TELEMETRY</text>
+  <rect x="2" y="2" width="956" height="360" rx="16" fill="#12161E" stroke="#334155" stroke-width="2"/>
+  <rect x="24" y="16" width="6" height="22" rx="3" fill="#00E096"/>
+  <text x="40" y="32" font-family="{FONT_SANS}" font-size="15" font-weight="900" fill="#F8FAFC" letter-spacing="0.6">GITHUB STATISTICS</text>
   <text x="936" y="32" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="#94A3B8" text-anchor="end">SOURCE: GITHUB REST API • UPDATED {esc(updated)}</text>
   {"".join(kpi_svg)}
-  <rect x="24" y="142" width="460" height="206" rx="13" fill="#181E29" stroke="#2D3748" stroke-width="1.5"/>
-  <text x="42" y="168" font-family="{FONT_SANS}" font-size="12" font-weight="900" fill="#38BDF8" letter-spacing="1.0">MOST-USED LANGUAGES  (% OF CODE BYTES)</text>
+  <rect x="24" y="140" width="460" height="204" rx="13" fill="#181E29" stroke="#2D3748" stroke-width="1.4"/>
+  <text x="42" y="166" font-family="{FONT_SANS}" font-size="12" font-weight="800" fill="#38BDF8" letter-spacing="0.8">MOST-USED LANGUAGES  (% OF BYTES)</text>
   {"".join(lang_rows)}
-  <rect x="500" y="142" width="436" height="206" rx="13" fill="#181E29" stroke="#2D3748" stroke-width="1.5"/>
-  <text x="518" y="168" font-family="{FONT_SANS}" font-size="12" font-weight="900" fill="#00E096" letter-spacing="1.0">REPOSITORY COMMIT ACTIVITY  (SAMPLED)</text>
+  <rect x="500" y="140" width="436" height="204" rx="13" fill="#181E29" stroke="#2D3748" stroke-width="1.4"/>
+  <text x="518" y="166" font-family="{FONT_SANS}" font-size="12" font-weight="800" fill="#00E096" letter-spacing="0.8">REPOSITORY COMMITS  (SAMPLED)</text>
   {"".join(repo_rows)}
 </svg>'''
 
@@ -469,6 +474,7 @@ def build_activity_blocks(snap: dict[str, Any]) -> str:
     tiles = []
     month_labels = []
     last_m = None
+    last_label_w = -10
     for w in range(53):
         for d in range(7):
             cur = start_date + dt.timedelta(days=w * 7 + d)
@@ -477,7 +483,9 @@ def build_activity_blocks(snap: dict[str, Any]) -> str:
             ds = cur.isoformat()
             cnt = int(daily.get(ds, 0))
             if d == 0 and cur.month != last_m:
-                month_labels.append(f'<text x="{ox + w * step:.1f}" y="46" font-family="{FONT_MONO}" font-size="9.5" fill="#94A3B8">{cur.strftime("%b").upper()}</text>')
+                if w - last_label_w >= 3:
+                    month_labels.append(f'<text x="{ox + w * step:.1f}" y="46" font-family="{FONT_MONO}" font-size="9.5" fill="#94A3B8">{cur.strftime("%b").upper()}</text>')
+                    last_label_w = w
                 last_m = cur.month
             if cnt == 0:
                 fill, stud = "#1E2634", "#2B3547"
@@ -556,17 +564,17 @@ def main() -> None:
          '<circle cx="18" cy="13" r="6" fill="#00E096"/><path d="M8 29c0-5.5 4.5-9 10-9s10 3.5 10 9" fill="#00E096"/>'),
         ("header-zones.svg", "SECTION 02", "MY DEVELOPMENT WORLD", "WHAT I DO", "#00A2FF",
          '<rect x="7" y="9" width="22" height="15" rx="3" fill="none" stroke="#00A2FF" stroke-width="2.4"/><line x1="12" y1="28" x2="24" y2="28" stroke="#00A2FF" stroke-width="2.4"/>'),
+        ("header-inventory.svg", "SECTION 02", "MY INVENTORY", "SKILL STACK", "#8B5CF6",
+         '<rect x="8" y="10" width="9" height="9" rx="2" fill="#F5B700"/><rect x="19" y="10" width="9" height="9" rx="2" fill="#00A2FF"/><rect x="8" y="21" width="9" height="9" rx="2" fill="#00E096"/><rect x="19" y="21" width="9" height="9" rx="2" fill="#8B5CF6"/>'),
         ("header-projects.svg", "SECTION 03", "MY EXPERIENCES", "FEATURED BUILDS", "#F5B700",
          '<polygon points="14,10 27,18 14,26" fill="#F5B700"/>'),
-        ("header-inventory.svg", "SECTION 04", "MY INVENTORY", "SKILL STACK", "#8B5CF6",
-         '<rect x="8" y="10" width="9" height="9" rx="2" fill="#F5B700"/><rect x="19" y="10" width="9" height="9" rx="2" fill="#00A2FF"/><rect x="8" y="21" width="9" height="9" rx="2" fill="#00E096"/><rect x="19" y="21" width="9" height="9" rx="2" fill="#8B5CF6"/>'),
-        ("header-journey.svg", "SECTION 05", "PLAYER JOURNEY", "EDUCATION", "#00B06F",
+        ("header-journey.svg", "SECTION 04", "PLAYER JOURNEY", "EDUCATION", "#00B06F",
          '<circle cx="11" cy="24" r="4" fill="#F5B700"/><circle cx="25" cy="12" r="4" fill="#00E096"/><path d="M14 21L22 15" stroke="#FFFFFF" stroke-width="2.2"/>'),
-        ("header-achievements.svg", "SECTION 06", "ACHIEVEMENTS", "CERTIFICATIONS", "#FFD84D",
+        ("header-achievements.svg", "SECTION 05", "ACHIEVEMENTS", "CERTIFICATIONS", "#FFD84D",
          '<polygon points="18,7 21.5,14 29,15 23.5,20 25,28 18,24 11,28 12.5,20 7,15 14.5,14" fill="#FFD84D"/>'),
-        ("header-stats.svg", "SECTION 07", "PLAYER STATISTICS", "GITHUB ACTIVITY", "#38BDF8",
+        ("header-stats.svg", "SECTION 06", "PLAYER STATISTICS", "GITHUB ACTIVITY", "#38BDF8",
          '<rect x="9" y="20" width="4.5" height="9" rx="1" fill="#00A2FF"/><rect x="16" y="13" width="4.5" height="16" rx="1" fill="#00E096"/><rect x="23" y="8" width="4.5" height="21" rx="1" fill="#F5B700"/>'),
-        ("header-contact.svg", "SECTION 08", "JOIN MY WORLD", "MULTIPLAYER LOBBY", "#00E096",
+        ("header-contact.svg", "SECTION 07", "JOIN MY WORLD", "MULTIPLAYER LOBBY", "#00E096",
          '<polygon points="18,7 28,18 18,29 8,18" fill="none" stroke="#00E096" stroke-width="2.4"/><circle cx="18" cy="18" r="4" fill="#FFD84D"/>'),
     ]
     for fname, tag, title, sub, acc, icon in headers:

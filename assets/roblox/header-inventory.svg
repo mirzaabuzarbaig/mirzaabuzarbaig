@@ -18,7 +18,7 @@
     <rect x="0" y="0" width="36" height="36" rx="9" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
     <rect x="8" y="10" width="9" height="9" rx="2" fill="#F5B700"/><rect x="19" y="10" width="9" height="9" rx="2" fill="#00A2FF"/><rect x="8" y="21" width="9" height="9" rx="2" fill="#00E096"/><rect x="19" y="21" width="9" height="9" rx="2" fill="#8B5CF6"/>
   </g>
-  <text x="76" y="26" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#8B5CF6" letter-spacing="1.6">SECTION 04</text>
+  <text x="76" y="26" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#8B5CF6" letter-spacing="1.6">SECTION 02</text>
   <text x="76" y="45" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="900" fill="#F8FAFC" letter-spacing="0.6">MY INVENTORY</text>
   <rect x="734" y="16" width="206" height="26" rx="13" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5"/>
   <text x="837" y="33" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#CBD5E1" text-anchor="middle">SKILL STACK</text>
