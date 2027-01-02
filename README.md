@@ -8,37 +8,21 @@
 
 <br />
 
-<div align="center">
-  <img src="assets/roblox/section-divider.svg" width="96%" alt="" />
-</div>
+---
 
 <a id="player-profile"></a>
-<div align="center">
-  <img src="assets/roblox/header-profile.svg" width="100%" alt="Player Profile — About Me" />
-</div>
 
-<br />
+## Player Profile
 
-<div align="center">
-  <img src="assets/roblox/player-profile.gif" width="100%" alt="Animated Roblox player profile card featuring Mirza Abuzar Baig's waving blocky developer avatar beside details: B.Tech Computer Science (Data Science) at MLR Institute of Technology, Hyderabad, focused on Full Stack Development, Backend Development, AI Applications, and Automation" />
-</div>
+**Mirza Abuzar Baig** · `@mirzaabuzarbaig`
 
-<details>
-<summary><b>Read text profile details</b></summary>
-<br />
+B.Tech Computer Science (Data Science) — MLR Institute of Technology, Hyderabad
 
-- **Name:** Mirza Abuzar Baig (`@mirzaabuzarbaig`)
-- **Education:** B.Tech Computer Science (Data Science) — MLR Institute of Technology, Hyderabad
+Focused on building practical software solutions that connect clean web interfaces, reliable backend APIs, databases, and applied AI workflows.
+
 - **Interests:** Full Stack Development · Backend Development · AI Applications · Automation
-- **Focus:** Building practical software solutions that connect clean web interfaces, reliable backend APIs, databases, and applied AI workflows.
 
-</details>
-
-<br />
-
-<div align="center">
-  <img src="assets/roblox/section-divider.svg" width="96%" alt="" />
-</div>
+---
 
 <a id="inventory"></a>
 <div align="center">
@@ -142,74 +126,6 @@
 - **[rag](https://github.com/mirzaabuzarbaig/rag)** — Python Retrieval-Augmented Generation explorations
 
 </details>
-
-<br />
-
-<div align="center">
-  <img src="assets/roblox/section-divider.svg" width="96%" alt="" />
-</div>
-
-<a id="journey"></a>
-<div align="center">
-  <img src="assets/roblox/header-journey.svg" width="100%" alt="Player Journey — Education" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="assets/roblox/journey-map.png" width="100%" alt="Static Roblox-style progression map with four floating checkpoint islands: Core Foundations, B.Tech Computer Science (Data Science) at MLR Institute of Technology Hyderabad, Full Stack Web and APIs, and AI and Automation" />
-</div>
-
-| Checkpoint | Stage | Focus |
-| :---: | :--- | :--- |
-| **1** | **Core Foundations** | Programming fundamentals with C, Java, Python, SQL, and R |
-| **2** | **B.Tech CSE (Data Science)** | **MLR Institute of Technology, Hyderabad** *(Current Degree)* |
-| **3** | **Full Stack Builds** | Connecting React, TypeScript, Spring Boot, Flask, Express, FastAPI, and databases |
-| **4** | **AI & Automation** | Exploring RAG, LangGraph agent workflows, ChromaDB, and practical AI applications |
-
-<br />
-
-<div align="center">
-  <img src="assets/roblox/section-divider.svg" width="96%" alt="" />
-</div>
-
-<a id="achievements"></a>
-<div align="center">
-  <img src="assets/roblox/header-achievements.svg" width="100%" alt="Achievements — Certifications" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="assets/roblox/achievements.svg" width="100%" alt="Roblox-style achievement badges for Python Programming (Udemy), Data Analytics Job Simulation (Deloitte Australia), and Git and GitHub Essentials" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="assets/roblox/section-divider.svg" width="96%" alt="" />
-</div>
-
-<a id="stats"></a>
-<div align="center">
-  <img src="assets/roblox/header-stats.svg" width="100%" alt="Player Statistics — GitHub Activity" />
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/mirzaabuzarbaig?tab=repositories">
-    <img src="assets/roblox/player-stats.svg" width="100%" alt="Live GitHub player statistics dashboard displaying real public repository count, followers, following, sampled commits, byte-weighted programming languages, and repository commit activity for mirzaabuzarbaig" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/mirzaabuzarbaig">
-    <img src="assets/roblox/activity-blocks.svg" width="100%" alt="53-week GitHub contribution baseplate grid styled as studded Roblox tiles showing public commits recorded for mirzaabuzarbaig" />
-  </a>
-</div>
 
 <br />
 
