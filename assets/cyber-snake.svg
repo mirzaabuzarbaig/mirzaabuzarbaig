@@ -40,7 +40,7 @@
   </g>
 
   <!-- Footer legend -->
-  <text x="46" y="222" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7d92b8" letter-spacing="1.2">AUTO-UPDATED VIA GITHUB ACTIONS  •  SYNCED: 2027-01-01</text>
+  <text x="46" y="222" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7d92b8" letter-spacing="1.2">AUTO-UPDATED VIA GITHUB ACTIONS  •  SYNCED: 2027-01-02</text>
   <text x="942" y="222" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7d92b8">LESS</text>
   <rect x="952" y="213" width="11" height="11" rx="2.5" fill="#0f172a" stroke="#1b2c4f" stroke-width="0.6"/><rect x="968" y="213" width="11" height="11" rx="2.5" fill="#0c3559" stroke="#1b2c4f" stroke-width="0.6"/><rect x="984" y="213" width="11" height="11" rx="2.5" fill="#0e6aa8" stroke="#1b2c4f" stroke-width="0.6"/><rect x="1000" y="213" width="11" height="11" rx="2.5" fill="#00b8e6" stroke="#1b2c4f" stroke-width="0.6"/><rect x="1016" y="213" width="11" height="11" rx="2.5" fill="#00f0ff" stroke="#1b2c4f" stroke-width="0.6"/>
   <text x="1040" y="222" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7d92b8">MORE</text>
